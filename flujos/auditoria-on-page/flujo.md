@@ -11,7 +11,7 @@ Cuando quieres revisar una página concreta (una URL) y obtener una lista corta 
    - Texto visible (copiado de la página).
    - HTML guardado (código fuente de la página).
    - Captura de pantalla.
-   - Filas exportadas de Screaming Frog (CSV) — solo si las exportaste tú.
+   - Opcional: filas exportadas de Screaming Frog (CSV) — solo reales, nunca inventadas. Ejemplo: [screaming-frog-internal-html.csv](../../evidencia/pataclub-alimento-senior/screaming-frog-internal-html.csv) ([E9]).
 3. Una lista «Evidencia» numerada (`E1`, `E2`…) que diga qué es cada archivo o fragmento.
 
 Adjunta también [las reglas comunes](../../reglas/reglas-comunes.md).

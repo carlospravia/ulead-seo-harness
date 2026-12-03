@@ -1,7 +1,7 @@
 # Evidencia numerada · Alimento Senior Pollo y Arroz
 
 Cita estas fuentes con su número: `[E1]`, `[E2]`…
-Todas salen de la misma página. Consulta: 3 de diciembre de 2026.
+E1–E8 salen de la misma página; E9, de un rastreo con Screaming Frog. Consulta: 3 de diciembre de 2026.
 
 | # | Qué es | Dónde está |
 |---|---|---|
@@ -13,6 +13,7 @@ Todas salen de la misma página. Consulta: 3 de diciembre de 2026.
 | E6 | Código HTML, `<head>`: title, meta description y canonical. | [pagina.html](pagina.html) |
 | E7 | Código HTML, datos estructurados JSON-LD (`Product` y `BreadcrumbList`). | [pagina.html](pagina.html) |
 | E8 | Código HTML, `<body>`: encabezados (`h1`, `h2`, `h3`) y textos `alt` de las imágenes. | [pagina.html](pagina.html) |
+| E9 | Exportación de Screaming Frog («Internal» → HTML): fila de esta URL, con su cabecera, sin modificar. Rastreo del 3 de diciembre de 2026. Opcional. | [screaming-frog-internal-html.csv](screaming-frog-internal-html.csv) |
 
 ## Lo que NO hay en esta evidencia
 
@@ -26,3 +27,8 @@ Si tu pieza necesita algo de esta lista, no lo inventes: márcalo (ver [reglas c
 
 Es una copia del HTML de la página publicada, descargada el 3 de diciembre de 2026. Si la abres en el navegador se verá sin estilos: es normal, lo que importa es el código.
 Para guardar tú el HTML de cualquier página: abre la página → clic derecho → «Ver código fuente de la página» → selecciona todo → copia y pega en un archivo `.txt` o `.html`.
+
+## Nota sobre `screaming-frog-internal-html.csv`
+
+Son dos líneas copiadas tal cual de la exportación del rastreo: la cabecera y la fila de esta URL. Ábrelo con una hoja de cálculo (Excel, Google Sheets o Numbers).
+Es evidencia opcional: el flujo A funciona sin ella.

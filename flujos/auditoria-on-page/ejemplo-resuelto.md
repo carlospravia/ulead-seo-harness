@@ -46,11 +46,23 @@ Se mantienen las 6 filas de la corrida 1. Se añade una:
 - Meta robots / X-Robots-Tag: el HTML no trae meta robots; un `noindex` puede venir en la cabecera HTTP, que no está en la evidencia.
 - Rendimiento, enlaces entrantes y estado de indexación: requieren otras herramientas.
 
+## Nota · Si añades Screaming Frog (E9, opcional)
+
+La fila del rastreo [E9] confirma:
+
+- Title de 66 caracteres y meta description de 148.
+- `h1`: «Alimento Senior Pollo y Arroz para perros».
+- Canonical a la propia URL.
+- `noindex, follow` en la cabecera `X-Robots-Tag` («Non-Indexable»): resuelve el punto de meta robots que arriba quedó sin comprobar.
+- Profundidad de rastreo 2 (a dos clics de la URL donde empezó el rastreo).
+
+Lo que la fila todavía no muestra: el JSON-LD. El `aggregateRating` solo se ve en el HTML [E7].
+
 ---
 
 ## Evidencia
 
-Ver [fuentes.md](../../evidencia/pataclub-alimento-senior/fuentes.md) (E1–E8).
+Ver [fuentes.md](../../evidencia/pataclub-alimento-senior/fuentes.md) (E1–E9).
 
 ## Decisiones pendientes para la persona
 

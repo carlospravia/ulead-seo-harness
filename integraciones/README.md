@@ -6,7 +6,7 @@
 
 1. Descarga el ZIP del repositorio y descomprímelo (en Windows: clic derecho → «Extraer todo»).
 2. Abre el chat de tu preferencia.
-3. Pega la instrucción del [README](../README.md#empieza-aquí).
+3. Pega la instrucción del [README](../README.md#la-instrucción-cópiala-tal-cual).
 4. Adjunta: `reglas/reglas-comunes.md` + el `flujo.md` que uses + los archivos de `evidencia/`.
 
 Si tu chat no acepta `.md`, cambia la extensión a `.txt` o copia y pega el contenido.

@@ -1,6 +1,6 @@
 # Ejemplo · Flujo B con R4 activa
 
-> **Ejemplo didáctico, salida de IA sin editar.** Claude Sonnet vía Claude Code (`claude -p`), 3 de diciembre de 2026, sin herramientas y sin instrucciones personales. Entrada: la instrucción del [README](../README.md#empieza-aquí) + [reglas comunes](../reglas/reglas-comunes.md) (completas) + [flujo B](../flujos/contenido-eeat/flujo.md) + [fuentes.md](../evidencia/pataclub-alimento-senior/fuentes.md) y [texto-visible.md](../evidencia/pataclub-alimento-senior/texto-visible.md). No es contenido para publicar.
+> **Ejemplo didáctico, salida de IA sin editar.** Claude Sonnet vía Claude Code (`claude -p`), 3 de diciembre de 2026, sin herramientas y sin instrucciones personales. Entrada: la instrucción del [README](../README.md#la-instrucción-cópiala-tal-cual) + [reglas comunes](../reglas/reglas-comunes.md) (completas) + [flujo B](../flujos/contenido-eeat/flujo.md) + [fuentes.md](../evidencia/pataclub-alimento-senior/fuentes.md) y [texto-visible.md](../evidencia/pataclub-alimento-senior/texto-visible.md). No es contenido para publicar.
 >
 > Comparación: [guias/extender-el-arnes.md](../guias/extender-el-arnes.md).
 
