@@ -44,6 +44,7 @@ Tú pones las reglas y la evidencia; la IA trabaja con eso; tú revisas y decide
 |---|---|
 | Solo probar | Sigue [Empieza aquí en 5 minutos](#-empieza-aquí-en-5-minutos) con el [flujo A](flujos/auditoria-on-page/flujo.md) y compara con su [ejemplo resuelto](flujos/auditoria-on-page/ejemplo-resuelto.md). |
 | Cambiar una regla | Sigue [guias/extender-el-arnes.md](guias/extender-el-arnes.md): desactiva una regla, repite el caso y compara los resultados. |
+| Tener mi propio arnés | Sigue [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md): saca tu copia con «Use this template» y cámbiale la evidencia, las reglas y los flujos. |
 | Conectar mi IA | Mira [integraciones/README.md](integraciones/README.md): qué archivo lee cada asistente y qué pide cada plan, con enlaces a la documentación oficial. |
 
 ## 📂 Los dos flujos
@@ -54,6 +55,12 @@ Tú pones las reglas y la evidencia; la IA trabaja con eso; tú revisas y decide
 | B · Contenido E-E-A-T | Escribir una pieza corta defendible afirmación por afirmación. | [flujo](flujos/contenido-eeat/flujo.md) · [plantilla](flujos/contenido-eeat/plantilla.md) · [ejemplo](flujos/contenido-eeat/ejemplo-resuelto.md) |
 
 Pregunta de la clase: «¿Qué debe comprobar una persona para saber si el alimento para perros senior le sirve a su perro?»
+
+## 🌱 Haz tuyo este arnés
+
+Este repositorio es una **plantilla**. Con el botón **«Use this template»** → **«Create a new repository»** obtienes una copia en tu cuenta, lista para que le pongas la evidencia de tu marca, tus reglas y tus flujos. Todo desde el navegador, sin programar.
+
+👉 Paso a paso en [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md).
 
 ## 💬 Abre tu IA
 
@@ -86,6 +93,7 @@ Este repositorio funciona con los dos: en un chat adjuntas los archivos; un agen
 
 ## 📚 Qué más hay
 
+- [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md): crea tu copia y hazla crecer.
 - [guias/extender-el-arnes.md](guias/extender-el-arnes.md): cambia una regla, repite el caso y compara.
 - [guias/patron-priorizar-y-medir.md](guias/patron-priorizar-y-medir.md): patrón para la Clase 5.
 - [hooks/](hooks/README.md): una comprobación automática (demo).
