@@ -75,7 +75,7 @@ Qué acepta cada uno y qué plan pide: [integraciones/README.md](integraciones/R
 
 ## 🎞️ Presentación de la clase
 
-[Presentación: Cómo dirigir una tarea de SEO con un arnés de IA](https://claude.ai/artifact/WodoCRgkGowCWRsa1bhdSS) · 33 diapositivas con diagramas; es el material que vimos en clase.
+[Presentación: Cómo dirigir una tarea de SEO con un arnés de IA](https://claude.ai/artifact/WodoCRgkGowCWRsa1bhdSS) · diapositivas con diagramas; es el material que vimos en clase.
 
 ## ❓ Preguntas frecuentes
 
