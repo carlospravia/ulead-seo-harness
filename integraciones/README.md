@@ -1,15 +1,33 @@
 # Integraciones: Claude, ChatGPT, Gemini, Grok
 
-**Una sola fuente:** las reglas, los flujos y la evidencia son archivos `.md` normales. Funcionan en cualquier chat.
+**Una sola fuente:** las reglas, las skills (flujos) y la evidencia son archivos `.md` normales. Funcionan en cualquier chat.
 
 ## Ruta común (sirve en todos)
 
 1. Descarga el ZIP del repositorio y descomprímelo (en Windows: clic derecho → «Extraer todo»).
 2. Abre el chat de tu preferencia.
 3. Pega la instrucción del [README](../README.md#la-instrucción-cópiala-tal-cual).
-4. Adjunta: `reglas/reglas-comunes.md` + el `flujo.md` que uses + los archivos de `evidencia/`.
+4. Adjunta: `reglas/reglas-comunes.md` + el `SKILL.md` de la skill que uses + los archivos de `evidencia/`.
 
 Si tu chat no acepta `.md`, cambia la extensión a `.txt` o copia y pega el contenido.
+
+## Skills: dónde las encuentra cada herramienta
+
+Las skills reales están en la carpeta visible [skills/](../skills/). Para que un agente las descubra solo, el repositorio trae **punteros**: un `SKILL.md` mínimo con el mismo `name` y `description` y una sola instrucción, «lee y sigue `skills/<name>/SKILL.md`». No hay contenido duplicado ni enlaces simbólicos, así que sobreviven a un ZIP en Windows. Las carpetas que empiezan con punto quedan ocultas en Finder y en el Explorador de Windows; por eso el contenido real no está ahí.
+
+Solo hay puntero donde la documentación oficial nombra la carpeta. Consulta de todas las fuentes: **3 de diciembre de 2026**.
+
+| Producto | Dónde busca skills en un proyecto (documentación oficial) | Puntero en este repo | Fuente | ¿Probado? |
+|---|---|---|---|---|
+| Claude Code | `.claude/skills/<skill-name>/SKILL.md`, en la carpeta donde lo abres y en las superiores hasta la raíz del repositorio. | `.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) | **Probado** (Claude Code 2.1.332, `claude -p --setting-sources project`): lista las dos skills con su descripción; al invocar `/contenido-eeat`, lo primero que hace es leer `skills/contenido-eeat/SKILL.md` y sigue la skill. |
+| Claude (app web / escritorio) | No busca en carpetas: subes la carpeta de la skill en un ZIP. «Ensure the folder name matches your skill's name»; `description` de 200 caracteres como máximo. | Ninguno. Puedes comprimir `skills/<name>/`; las reglas quedan fuera del ZIP, así que adjúntalas en el chat. | [Crear skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) · [Usar skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | **No probado.** |
+| Codex | «Codex scans `.agents/skills` in every directory from your current working directory up to the repository root». | `.agents/skills/` | [Build skills](https://learn.chatgpt.com/docs/build-skills) | **No probado.** |
+| ChatGPT (app) | No busca en carpetas: creas la skill en el chat o en el editor, o «Upload from your computer». | Ninguno. | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | **No probado.** |
+| Gemini CLI | «Located in `.gemini/skills/` or the `.agents/skills/` alias». Ojo con el plan: ver la tarjeta de Gemini abajo. | `.agents/skills/` | [Agent Skills](https://geminicli.com/docs/cli/skills/) | **No probado.** |
+| Grok Build · Agents Window | `.agents/skills/` y `.cursor/skills/`; además «also loads skills from Claude and Codex directories», incluido `.claude/skills/`. | `.agents/skills/` y `.claude/skills/` (podría listar cada skill dos veces; no comprobado). | [Skills](https://docs.grok.com/build/agents-window/skills) | **No probado.** |
+| Grok Build · terminal | «`./.grok/skills/` (walked up to the repo root)». | `.grok/skills/` | [Skills, plugins y marketplaces](https://docs.grok.com/build/features/skills-plugins-marketplaces) | **No probado.** |
+
+Formato de las skills: el estándar abierto [Agent Skills](https://agentskills.io/specification). `name` en minúsculas con guiones e igual al nombre de la carpeta; `description` dice qué hace la skill y cuándo usarla.
 
 ## Por proveedor
 

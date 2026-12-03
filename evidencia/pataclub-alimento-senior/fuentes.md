@@ -31,4 +31,4 @@ Para guardar tú el HTML de cualquier página: abre la página → clic derecho 
 ## Nota sobre `screaming-frog-internal-html.csv`
 
 Son dos líneas copiadas tal cual de la exportación del rastreo: la cabecera y la fila de esta URL. Ábrelo con una hoja de cálculo (Excel, Google Sheets o Numbers).
-Es evidencia opcional: el flujo A funciona sin ella.
+Es evidencia opcional: la skill de auditoría (flujo A) funciona sin ella.

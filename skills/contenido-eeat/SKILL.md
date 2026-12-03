@@ -1,4 +1,13 @@
-# Flujo B · Contenido E-E-A-T con evidencia
+---
+name: contenido-eeat
+description: "Redacta una pieza corta con E-E-A-T, afirmación por afirmación, con evidencia citada [E#] y revisión crítica. Úsala para escribir contenido SEO, respuestas, secciones o guías defendibles."
+---
+
+# Contenido E-E-A-T con evidencia (flujo B)
+
+Una skill es un flujo reutilizable: pasos fijos que la IA sigue para una tarea. Este archivo funciona igual si lo adjuntas a un chat o si un agente lo encuentra en la carpeta.
+
+**Antes de empezar, lee y aplica [las reglas comunes](../../reglas/reglas-comunes.md).** En un chat, adjúntalas junto con este archivo.
 
 E-E-A-T: experiencia, pericia (expertise), autoridad y confiabilidad. Aquí lo usamos de forma práctica: que cada afirmación tenga respaldo y que se vea qué falta.
 
@@ -15,8 +24,6 @@ Cuando necesitas una pieza corta (respuesta, sección de página, guía) que una
 | Objetivo | Ayudar a decidir antes de comprar |
 | Hechos | Lo que sabes y puedes mostrar |
 | Fuentes | Lista «Evidencia» numerada (`E1`, `E2`…) |
-
-Adjunta también [las reglas comunes](../../reglas/reglas-comunes.md).
 
 ## Pasos
 

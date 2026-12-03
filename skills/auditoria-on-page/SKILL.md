@@ -1,4 +1,13 @@
-# Flujo A · Auditoría on-page con evidencia
+---
+name: auditoria-on-page
+description: "Audita una página (URL) con evidencia citada [E#]: contenido, title, meta description, canonical, encabezados y JSON-LD. Úsala para una auditoría SEO on-page o revisar una ficha de producto."
+---
+
+# Auditoría on-page con evidencia (flujo A)
+
+Una skill es un flujo reutilizable: pasos fijos que la IA sigue para una tarea. Este archivo funciona igual si lo adjuntas a un chat o si un agente lo encuentra en la carpeta.
+
+**Antes de empezar, lee y aplica [las reglas comunes](../../reglas/reglas-comunes.md).** En un chat, adjúntalas junto con este archivo.
 
 ## Cuándo usarlo
 
@@ -13,8 +22,6 @@ Cuando quieres revisar una página concreta (una URL) y obtener una lista corta 
    - Captura de pantalla.
    - Opcional: filas exportadas de Screaming Frog (CSV) — solo reales, nunca inventadas. Ejemplo: [screaming-frog-internal-html.csv](../../evidencia/pataclub-alimento-senior/screaming-frog-internal-html.csv) ([E9]).
 3. Una lista «Evidencia» numerada (`E1`, `E2`…) que diga qué es cada archivo o fragmento.
-
-Adjunta también [las reglas comunes](../../reglas/reglas-comunes.md).
 
 ## Pasos (lo que hace la IA)
 

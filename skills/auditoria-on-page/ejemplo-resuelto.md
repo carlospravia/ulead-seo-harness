@@ -1,6 +1,6 @@
 # Ejemplo resuelto · Flujo A con el alimento senior de PataClub
 
-> **Ejemplo didáctico.** Es la salida de una IA (Claude) siguiendo [flujo.md](flujo.md) y las [reglas comunes](../../reglas/reglas-comunes.md) al pie de la letra, ejecutada el 3 de diciembre de 2026. La revisó una persona. Sitio y producto son ficticios.
+> **Ejemplo didáctico.** Es la salida de una IA (Claude) siguiendo [SKILL.md](SKILL.md) y las [reglas comunes](../../reglas/reglas-comunes.md) al pie de la letra, ejecutada el 3 de diciembre de 2026. La revisó una persona. Sitio y producto son ficticios.
 
 Se corrió dos veces, con la misma URL y distinta evidencia. Compara qué cambia.
 
@@ -72,4 +72,4 @@ Ver [fuentes.md](../../evidencia/pataclub-alimento-senior/fuentes.md) (E1–E9).
 
 ## Qué enseña la comparación
 
-La valoración 4,8/126 **no aparece** en la corrida 1 y **sí** en la 2. No es que la IA «se equivocara» la primera vez: con solo texto visible esa falla es invisible. Por eso el flujo obliga a listar lo que quedó sin comprobar.
+La valoración 4,8/126 **no aparece** en la corrida 1 y **sí** en la 2. No es que la IA «se equivocara» la primera vez: con solo texto visible esa falla es invisible. Por eso la skill obliga a listar lo que quedó sin comprobar.

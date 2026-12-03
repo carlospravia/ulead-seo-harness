@@ -1,6 +1,6 @@
 # Patrón · Priorizar y medir (para la Clase 5)
 
-Cuando ya tienes hallazgos (por ejemplo, del flujo A), este patrón te ayuda a decidir qué hacer primero y cómo saber si funcionó.
+Cuando ya tienes hallazgos (por ejemplo, de la skill de auditoría, flujo A), este patrón te ayuda a decidir qué hacer primero y cómo saber si funcionó.
 Usa las mismas [reglas comunes](../reglas/reglas-comunes.md): cada acción remite a evidencia, lo que falta se marca y **la persona decide**.
 
 ## Insumos

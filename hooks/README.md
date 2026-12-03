@@ -17,7 +17,7 @@ Si falla, devuelve el código 2 y un mensaje en español. En `PostToolUse` el ar
 ## Qué NO comprueba
 
 **Que el campo tenga texto ≠ que el texto respalde la conclusión.**
-El hook no lee la evidencia ni sabe si `[E1]` dice lo que la fila afirma. Eso lo hace una persona (o el paso de revisión del flujo).
+El hook no lee la evidencia ni sabe si `[E1]` dice lo que la fila afirma. Eso lo hace una persona (o el paso de revisión de la skill).
 
 ## Cómo hacer la demo
 

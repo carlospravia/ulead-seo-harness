@@ -1,6 +1,6 @@
 # Crea tu propio arnés · Tu copia, tus reglas
 
-Este repositorio es una **plantilla**: puedes sacar una copia a tu cuenta y hacerla crecer con tus marcas, tus reglas y tus flujos.
+Este repositorio es una **plantilla**: puedes sacar una copia a tu cuenta y hacerla crecer con tus marcas, tus reglas y tus skills (flujos).
 Todo se hace desde el navegador. No instalas nada y no escribes código.
 
 ```mermaid
@@ -8,7 +8,7 @@ flowchart LR
     A["Plantilla del curso"] -->|Use this template| B["Tu repositorio"]
     B --> C["Tu evidencia"]
     B --> D["Tus reglas"]
-    B --> E["Tus flujos"]
+    B --> E["Tus skills"]
     C & D & E --> F["Tu chat de IA"]
 ```
 
@@ -19,8 +19,8 @@ flowchart LR
    Fuente: [Crear un repositorio a partir de una plantilla](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) (GitHub Docs, consulta: 3 dic 2026).
 3. **Pon tu evidencia.** Entra a la carpeta `evidencia/`, pulsa **«Add file»** → **«Upload files»** y sube lo que tengas de tu página: el texto visible, el HTML guardado, una exportación de Screaming Frog. Anota cada archivo en una lista numerada como la de [fuentes.md](../evidencia/pataclub-alimento-senior/fuentes.md): de ahí salen las citas `[E#]`.
 4. **Ajusta una regla.** Abre [reglas/reglas-comunes.md](../reglas/reglas-comunes.md), pulsa el ícono del lápiz, cambia o añade una regla de tu marca (tono, palabras que no usas, quién aprueba) y guarda con **«Commit changes…»**. Escribe en una línea qué cambiaste y por qué.
-5. **Crea tu primer flujo.** Copia una [plantilla](../flujos/contenido-eeat/plantilla.md) con **«Add file»** → **«Create new file»** en una carpeta nueva, por ejemplo `flujos/descripcion-de-producto/flujo.md`. Mantén las cinco partes: cuándo usarlo, insumos, pasos, entrega y cómo revisar.
-6. **Úsalo en tu chat.** Igual que en el [README](../README.md): pega la instrucción y adjunta tus reglas, tu flujo y tu evidencia. Si quieres que tu IA lea el repositorio directamente, mira [integraciones](../integraciones/README.md).
+5. **Crea tu primera skill.** Con **«Add file»** → **«Create new file»**, crea `skills/descripcion-de-producto/SKILL.md` y copia dentro una skill existente, por ejemplo [la de contenido](../skills/contenido-eeat/SKILL.md). Cambia la cabecera: `name` igual al nombre de la carpeta (minúsculas y guiones) y `description` con qué hace y cuándo usarla. Mantén las cinco partes: cuándo usarlo, insumos, pasos, entrega y cómo revisar. Si quieres que un agente la encuentre solo, añade su puntero ([integraciones](../integraciones/README.md#skills-dónde-las-encuentra-cada-herramienta)).
+6. **Úsalo en tu chat.** Igual que en el [README](../README.md): pega la instrucción y adjunta tus reglas, tu skill y tu evidencia. Si quieres que tu IA lea el repositorio directamente, mira [integraciones](../integraciones/README.md).
 
 ## Cómo hacerlo crecer sin perderte
 

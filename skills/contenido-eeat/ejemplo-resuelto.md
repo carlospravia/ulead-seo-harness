@@ -1,6 +1,6 @@
 # Ejemplo resuelto · Flujo B con el alimento senior de PataClub
 
-> **Ejemplo didáctico.** Basado en una salida real de IA (Claude Sonnet, 3 dic 2026) siguiendo [flujo.md](flujo.md) con las [reglas comunes](../../reglas/reglas-comunes.md) completas, recortada y adaptada: la transición y las enfermedades, que la IA señaló en su revisión, se pasaron al borrador para mostrar las marcas. Las decisiones del paso 4 son un ejemplo de cómo las escribiría una estudiante. Producto y sitio ficticios.
+> **Ejemplo didáctico.** Basado en una salida real de IA (Claude Sonnet, 3 dic 2026) siguiendo [SKILL.md](SKILL.md) con las [reglas comunes](../../reglas/reglas-comunes.md) completas, recortada y adaptada: la transición y las enfermedades, que la IA señaló en su revisión, se pasaron al borrador para mostrar las marcas. Las decisiones del paso 4 son un ejemplo de cómo las escribiría una estudiante. Producto y sitio ficticios.
 > La salida completa está en [informes/ejemplo-contenido-r4-activa.md](../../informes/ejemplo-contenido-r4-activa.md).
 
 ## Insumos
