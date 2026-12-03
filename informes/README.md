@@ -4,7 +4,7 @@ Aquí se guardan los resultados de las skills. Un archivo por entrega, en Markdo
 
 Nombre sugerido: `<skill>-<tema>-<fecha>.md`, por ejemplo `auditoria-alimento-senior-2026-12-03.md`.
 
-Si usas Claude Code en esta carpeta, cada informe que se guarde aquí pasa por el [hook de evidencia](../hooks/README.md).
+Si usas Claude Code en esta carpeta, cada informe que se guarde aquí pasa por el [hook de evidencia](../hooks/README.md), que revisa la columna «Evidencia» (flujo A) o «Respaldo» (flujo B).
 
 ## Ejemplos incluidos
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Checks that no row of a markdown table with an "Evidencia" column has that cell empty.
+// Checks that no row of a markdown table with an "Evidencia" (skill A) or "Respaldo…" (skill B)
+// column has that cell empty.
 //
 // Two ways to run it:
 //   1. Claude Code PostToolUse hook: receives the hook JSON on stdin and only checks
@@ -12,7 +13,8 @@
 import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 
-const EVIDENCE_HEADER = 'evidencia';
+// Skill A uses «Evidencia»; skill B uses «Respaldo [E#] o marca» (or just «Respaldo»).
+const isEvidenceHeader = (h) => h === 'evidencia' || h.startsWith('respaldo');
 const REPORTS_DIR = 'informes';
 const LABEL_HEADERS = ['hallazgo', 'afirmación', 'afirmacion'];
 
@@ -35,7 +37,7 @@ export function findEmptyEvidence(markdown) {
   for (let i = 0; i < lines.length - 1; i++) {
     if (!isTableLine(lines[i]) || !isSeparator(lines[i + 1])) continue;
     const headers = splitRow(lines[i]).map((h) => h.toLowerCase());
-    const col = headers.indexOf(EVIDENCE_HEADER);
+    const col = headers.findIndex(isEvidenceHeader);
     if (col === -1) continue;
     tablesWithEvidence++;
     const labelCol = headers.findIndex((h) => LABEL_HEADERS.includes(h));
@@ -86,7 +88,8 @@ function main() {
       process.exit(0); // Not our business if the input is not JSON.
     }
     projectDir = process.env.CLAUDE_PROJECT_DIR || input.cwd || projectDir;
-    const target = input?.tool_input?.file_path;
+    // Claude Code sends tool_input.file_path; some tools that reuse this config send camelCase.
+    const target = input?.tool_input?.file_path ?? input?.toolInput?.file_path ?? input?.toolInput?.filePath;
     if (!target || !isInsideReports(target, projectDir)) process.exit(0);
     filePath = path.resolve(projectDir, target);
   }
@@ -103,7 +106,7 @@ function main() {
     const list = problems.map((p) => `  - línea ${p.line}: «${p.label}»`).join('\n');
     console.error(
       `Verificación de evidencia: FALLA en ${name}\n` +
-        `Estas filas tienen vacía la columna «Evidencia»:\n${list}\n` +
+        `Estas filas tienen vacía la columna «Evidencia» o «Respaldo»:\n${list}\n` +
         `Completa cada celda con la cita [E#] y el fragmento que respalda el hallazgo, o quita la fila.\n` +
         `Ojo: que la celda tenga texto no prueba que ese texto respalde la conclusión; eso lo revisa una persona.`,
     );
@@ -113,8 +116,8 @@ function main() {
   if (manualFile) {
     const detail =
       tablesWithEvidence > 0
-        ? `${tablesWithEvidence} tabla(s) con columna «Evidencia», ninguna celda vacía.`
-        : 'No hay tablas con columna «Evidencia»; no hay nada que comprobar.';
+        ? `${tablesWithEvidence} tabla(s) con columna «Evidencia» o «Respaldo», ninguna celda vacía.`
+        : 'No hay tablas con columna «Evidencia» o «Respaldo»; no hay nada que comprobar.';
     console.log(`Verificación de evidencia: PASA en ${name}. ${detail}`);
   }
   process.exit(0);

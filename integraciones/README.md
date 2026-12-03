@@ -13,7 +13,7 @@ Si tu chat no acepta `.md`, cambia la extensión a `.txt` o copia y pega el cont
 
 ## Skills: dónde las encuentra cada herramienta
 
-Las skills reales están en la carpeta visible [skills/](../skills/). Para que un agente las descubra solo, el repositorio trae **punteros**: un `SKILL.md` mínimo con el mismo `name` y `description` y una sola instrucción, «lee y sigue `skills/<name>/SKILL.md`». No hay contenido duplicado ni enlaces simbólicos, así que sobreviven a un ZIP en Windows. Las carpetas que empiezan con punto quedan ocultas en Finder y en el Explorador de Windows; por eso el contenido real no está ahí.
+Las skills reales están en la carpeta visible [skills/](../skills/). Para que un agente las descubra solo, el repositorio trae **punteros**: un `SKILL.md` mínimo con el mismo `name` y `description` y una sola instrucción, «lee y sigue `skills/<name>/SKILL.md`». No hay contenido duplicado ni enlaces simbólicos, así que sobreviven a un ZIP en Windows. Las carpetas que empiezan con punto quedan ocultas en Finder (macOS) y son fáciles de pasar por alto; por eso el contenido real no está ahí.
 
 Solo hay puntero donde la documentación oficial nombra la carpeta. Consulta de todas las fuentes: **3 de diciembre de 2026**.
 
@@ -43,7 +43,7 @@ Todas las consultas a documentación: **3 de diciembre de 2026**. Los planes y n
 | Qué archivos descubre | Ninguno: adjuntas tú. | `CLAUDE.md` (y `AGENTS.md` solo si no hay `CLAUDE.md`); `CLAUDE.md` puede importar otros archivos con `@ruta` ([Memoria](https://code.claude.com/docs/en/memory)). Hooks en `.claude/settings.json` ([Hooks](https://code.claude.com/docs/en/hooks)). |
 | Qué probé realmente | **No probado** en la app. | **Probado** (Claude Code 2.1.332, macOS): flujo B con R4 activa y desactivada, y el hook de [hooks/](../hooks/README.md). |
 
-Archivo de entrada en este repo: [`CLAUDE.md`](../CLAUDE.md), que solo importa las reglas comunes.
+Archivo de entrada en este repo: [`CLAUDE.md`](../CLAUDE.md), que solo importa `AGENTS.md` y las reglas comunes.
 
 ### ChatGPT (OpenAI)
 
@@ -65,7 +65,7 @@ Archivo de entrada en este repo: [`AGENTS.md`](../AGENTS.md). El hook de este re
 | Qué archivos descubre | Ninguno: adjuntas tú. | `GEMINI.md` (global, en la carpeta y sus superiores); se puede configurar para leer `AGENTS.md` con `context.fileName` ([GEMINI.md](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/gemini-md.md)). |
 | Qué probé realmente | **No probado.** | **No probado.** |
 
-Archivo de entrada en este repo: [`GEMINI.md`](../GEMINI.md). Si tu plan no da acceso a Gemini CLI, usa la ruta común en la app.
+Archivo de entrada en este repo: [`GEMINI.md`](../GEMINI.md). Solo importa `AGENTS.md` y las reglas. Según la documentación de Gemini CLI, las cuentas gratuitas y de Google One pasaron a Antigravity CLI, que también lee `GEMINI.md`, `AGENTS.md` y `.agents/skills/` ([migración](https://antigravity.google/docs/cli/gcli-migration), consulta: 3 dic 2026; no probado). Si no tienes acceso a ninguna, usa la ruta común en la app.
 
 ### Grok (xAI)
 
@@ -80,4 +80,4 @@ Grok Build leería [`AGENTS.md`](../AGENTS.md) y [`CLAUDE.md`](../CLAUDE.md); am
 
 ## Por qué los archivos de entrada son tan cortos
 
-`CLAUDE.md`, `AGENTS.md` y `GEMINI.md` solo apuntan a [reglas/reglas-comunes.md](../reglas/reglas-comunes.md). Si copiáramos las reglas en cada uno, tarde o temprano dirían cosas distintas. Una regla, un lugar.
+`AGENTS.md` lista las piezas del arnés; `CLAUDE.md` y `GEMINI.md` solo lo importan junto con [reglas/reglas-comunes.md](../reglas/reglas-comunes.md) (`@AGENTS.md`, `@reglas/reglas-comunes.md`). Si copiáramos el texto en cada uno, tarde o temprano dirían cosas distintas. Una regla, un lugar. Codex no tiene importación documentada: ahí las reglas llegan porque `AGENTS.md` y cada skill piden leerlas.
