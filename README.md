@@ -42,6 +42,7 @@ Si tu chat no acepta archivos `.md`, cámbiales la extensión a `.txt` o copia y
 | `lead-seo-auditoria-on-page` · flujo A | Revisar una página y sacar hallazgos con evidencia. | [skill](skills/lead-seo-auditoria-on-page/SKILL.md) · [plantilla](skills/lead-seo-auditoria-on-page/plantilla.md) · [ejemplo](skills/lead-seo-auditoria-on-page/ejemplo-resuelto.md) |
 | `lead-seo-contenido-eeat` · flujo B | Escribir una pieza corta, defendible afirmación por afirmación. | [skill](skills/lead-seo-contenido-eeat/SKILL.md) · [plantilla](skills/lead-seo-contenido-eeat/plantilla.md) · [ejemplo](skills/lead-seo-contenido-eeat/ejemplo-resuelto.md) |
 | `lead-seo-priorizar-y-medir` · flujo C | Ordenar los hallazgos en acciones con prioridad y responsable. | [skill](skills/lead-seo-priorizar-y-medir/SKILL.md) · [plantilla](skills/lead-seo-priorizar-y-medir/plantilla.md) · [ejemplo](skills/lead-seo-priorizar-y-medir/ejemplo-resuelto.md) |
+| `lead-seo-difusion-off-page` · flujo D | Decidir a quién ofrecerle una pieza para que la mencione o la enlace. | [skill](skills/lead-seo-difusion-off-page/SKILL.md) · [plantilla](skills/lead-seo-difusion-off-page/plantilla.md) · [ejemplo](skills/lead-seo-difusion-off-page/ejemplo-resuelto.md) |
 | `lead-seo-crear-skill` | Convertir una tarea que repites en una skill nueva. | [skill](skills/lead-seo-crear-skill/SKILL.md) · [plantilla](skills/lead-seo-crear-skill/plantilla.md) · [ejemplo](skills/lead-seo-crear-skill/ejemplo-resuelto.md) |
 
 Las skills del curso empiezan con `lead-seo-`. Las tuyas llevan el prefijo de tu marca.
