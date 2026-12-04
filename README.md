@@ -25,7 +25,7 @@ No necesitas instalar nada.
 Sigue paso a paso el flujo adjunto y respeta todas las reglas adjuntas. Usa solo la evidencia adjunta y cita cada dato con su número [E#]. Si te falta un insumo, pídemelo antes de empezar. No tomes decisiones por mí: al final, déjame las decisiones pendientes.
 
 Mis insumos:
-- (completa según el flujo: URL y evidencia para el flujo A; audiencia, pregunta, objetivo, hechos y fuentes para el flujo B)
+- (completa según el flujo: URL y evidencia para el flujo A; audiencia, pregunta, objetivo, hechos y fuentes para el flujo B; hallazgos, evidencia y lo que sabes del equipo para el flujo C)
 ```
 
 ## 🧭 Cómo funciona
@@ -46,7 +46,7 @@ Tú pones las reglas y la evidencia; la IA trabaja con eso; tú revisas y decide
 |---|---|
 | Solo probar | Sigue [Empieza aquí en 5 minutos](#-empieza-aquí-en-5-minutos) con la [skill de auditoría (flujo A)](skills/lead-seo-auditoria-on-page/SKILL.md) y compara con su [ejemplo resuelto](skills/lead-seo-auditoria-on-page/ejemplo-resuelto.md). |
 | Cambiar una regla | Sigue [guias/extender-el-arnes.md](guias/extender-el-arnes.md): desactiva una regla, repite el caso y compara los resultados. |
-| Tener mi propio arnés | Sigue [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md): saca tu copia con «Use this template» y cámbiale la evidencia, las reglas y las skills. |
+| Tener mi propio arnés | Sigue [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md): saca tu copia con «Use this template» y cámbiale la evidencia, las reglas y las skills. Puedes pedirle los cambios a tu IA y limitarte a revisarlos. |
 | Crear mi propia skill | Sigue [guias/crea-tu-propia-skill.md](guias/crea-tu-propia-skill.md): un método en cinco pasos, con una plantilla en blanco y una skill que te entrevista y la redacta contigo. |
 | Conectar mi IA | Mira [integraciones/README.md](integraciones/README.md): qué archivo lee cada asistente y qué pide cada plan, con enlaces a la documentación oficial. |
 
@@ -62,14 +62,6 @@ Tú pones las reglas y la evidencia; la IA trabaja con eso; tú revisas y decide
 Todas las skills del curso empiezan con `lead-seo-`, para que las distingas de las que crees o instales después. Cómo pedir una por su nombre y cómo ver cuáles tienes: [integraciones](integraciones/README.md#cómo-pedir-una-skill-por-su-nombre-y-ver-cuáles-tienes).
 
 Pregunta de la clase: «¿Qué debe comprobar una persona para saber si el alimento para perros senior le sirve a su perro?»
-
-## 🌱 Haz tuyo este arnés
-
-Este repositorio es una **plantilla**. Con el botón **«Use this template»** → **«Create a new repository»** obtienes una copia en tu cuenta, lista para que le pongas la evidencia de tu marca, tus reglas y tus skills. Todo desde el navegador, sin programar.
-
-👉 Paso a paso en [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md).
-
-No hace falta dominar GitHub: puedes [pedirle los cambios a tu IA](guias/crea-tu-propio-arnes.md#que-tu-ia-lo-haga-por-ti) y limitarte a revisarlos y aceptarlos.
 
 ## 💬 Abre tu IA
 
@@ -90,26 +82,20 @@ Qué acepta cada uno y qué plan pide: [integraciones/README.md](integraciones/R
 No. Las reglas, las skills y la evidencia son archivos de texto: los copias, pegas o adjuntas en el chat. Los agentes y el [hook](hooks/README.md) son opcionales.
 
 **¿Necesito cuenta de GitHub?**
-Para leer y descargar, solo si el repositorio no es público: según GitHub, «Public repositories are accessible to everyone on the internet» ([Acerca de los repositorios](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories), consulta: 3 dic 2026). Para proponer cambios (ramas, *pull requests*) sí necesitas cuenta; el ejercicio [Hello World](https://docs.github.com/en/get-started/using-github/hello-world) de GitHub te enseña ese flujo.
+Para leer y descargar, no: este repositorio es público. Para tener tu propia copia, sí; es gratuita ([crea tu propio arnés](guias/crea-tu-propio-arnes.md)).
 
 **¿Qué plan de IA necesito?**
-Para la ruta común basta un chat que acepte archivos adjuntos (o copiar y pegar el texto). Los planes cambian seguido; lo que dice hoy la documentación oficial de cada proveedor está citado en [integraciones/README.md](integraciones/README.md). Por ejemplo, los Proyectos de Claude están disponibles también en cuentas gratuitas (máximo cinco), y Claude Code pide un plan Pro, Max o Ultra.
+Para la ruta común basta un chat que acepte archivos adjuntos (o copiar y pegar el texto). Los planes cambian seguido; lo que dice hoy la documentación oficial de cada proveedor está citado en [integraciones/README.md](integraciones/README.md).
 
-## 🤖 Chat vs agente
+## 📚 Material de consulta
 
-Un **chat** responde a lo que pegas. Un **agente** además tiene herramientas (leer archivos, navegar, ejecutar), reglas que lo orientan y skills (flujos) que sigue paso a paso.
-Este repositorio funciona con los dos: en un chat adjuntas los archivos; un agente (como Claude Code o Codex) los encuentra solo en la carpeta. Detalles por proveedor en [integraciones](integraciones/README.md).
-
-## 📚 Qué más hay
-
-- [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md): crea tu copia y hazla crecer.
-- [guias/crea-tu-propia-skill.md](guias/crea-tu-propia-skill.md): el método para escribir tus propias skills.
-- [guias/extender-el-arnes.md](guias/extender-el-arnes.md): cambia una regla, repite el caso y compara.
-- [guias/patron-priorizar-y-medir.md](guias/patron-priorizar-y-medir.md): el patrón de la Clase 5, explicado. Su skill es `lead-seo-priorizar-y-medir`.
-- [hooks/](hooks/README.md): una comprobación automática (demo).
+- [hooks/](hooks/README.md): una comprobación automática (demo, opcional).
 - [informes/](informes/README.md): dónde guardar tus resultados.
 
-## 🔗 Recursos para seguir aprendiendo sobre arneses de IA
+<details>
+<summary>Recursos para seguir aprendiendo y glosario</summary>
+
+### Recursos
 
 Fuentes oficiales, revisadas el 3 de diciembre de 2026.
 
@@ -122,7 +108,7 @@ Fuentes oficiales, revisadas el 3 de diciembre de 2026.
 - [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) (Google Search Central) · `EN` — Las preguntas de Google para evaluar tu contenido, incluido E-E-A-T y el «quién, cómo y por qué».
 - [Google Search's guidance on generative AI content on your website](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) (Google Search Central) · `EN` — Qué dice Google sobre usar IA generativa: exactitud, calidad y relevancia, y el abuso de contenido a escala.
 
-## 📖 Glosario mínimo
+### Glosario mínimo
 
 | Palabra | Qué significa aquí |
 |---|---|
@@ -133,5 +119,7 @@ Fuentes oficiales, revisadas el 3 de diciembre de 2026.
 | Flujo | Los pasos que la IA sigue para una tarea, con insumos y entrega definidos. |
 | Skill | Un flujo reutilizable en formato estándar: una carpeta con un `SKILL.md` (nombre, descripción y pasos) y sus archivos de apoyo. |
 | Arnés | Reglas + flujos + herramientas + verificaciones con que diriges y revisas a la IA. |
+
+</details>
 
 Sitio de práctica: https://pataclub-seo.web.app/ (tienda ficticia, no indexada).

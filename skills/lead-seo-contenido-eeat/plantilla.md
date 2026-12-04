@@ -31,3 +31,7 @@
 ## Evidencia
 
 - E1:
+
+## Decisiones pendientes para la persona
+
+1.

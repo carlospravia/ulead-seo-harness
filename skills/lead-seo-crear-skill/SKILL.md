@@ -5,7 +5,7 @@ description: "Entrevista a la persona y redacta un SKILL.md nuevo con cinco part
 
 # Crear una skill nueva
 
-Una skill es un flujo reutilizable: pasos fijos que la IA sigue para una tarea. Esta skill sirve para escribir otras. Funciona igual si la adjuntas a un chat o si un agente la encuentra en la carpeta.
+Una skill es un flujo reutilizable: pasos fijos que la IA sigue para una tarea. Esta skill sirve para escribir otras.
 
 **Antes de empezar, lee y aplica [las reglas comunes](../../reglas/reglas-comunes.md).** En un chat, adjúntalas junto con este archivo y con la [plantilla](plantilla.md).
 
@@ -53,7 +53,7 @@ Roles: **Persona** conoce la tarea y decide → **IA** pregunta, redacta y revis
 ## Entrega
 
 1. El contenido completo de `skills/<nombre>/SKILL.md`, en un bloque listo para copiar. Vuelve a mostrarlo entero en este mensaje, aunque no haya cambiado desde la revisión.
-2. Dónde guardarlo: pregúntale dónde guarda sus archivos. Si usa GitHub: «Add file» → «Create new file» con el nombre `skills/<nombre>/SKILL.md`. Si no, un archivo de texto llamado `SKILL.md` en la carpeta que elija (por ejemplo, Drive), que adjuntará junto con las reglas. Las reglas comunes se usan tal como están: no las adaptes ni las reescribas para su caso.
+2. Dónde guardarlo: pregúntale dónde guarda sus archivos. Si usa GitHub: «Add file» → «Create new file» con el nombre `skills/<nombre>/SKILL.md`. Si no, un archivo de texto llamado `SKILL.md` en la carpeta que elija (por ejemplo, Drive), que adjuntará junto con las reglas. Las reglas comunes se usan tal como están: desde esta skill no las adaptes ni las reescribas para su caso.
 3. La sección «Decisiones pendientes para la persona».
 
 ## Cómo revisar el resultado

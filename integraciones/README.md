@@ -1,13 +1,12 @@
 # Integraciones: Claude, ChatGPT, Gemini, Grok
 
-**Una sola fuente:** las reglas, las skills (flujos) y la evidencia son archivos `.md` normales. Funcionan en cualquier chat.
+**Si solo adjuntas archivos en un chat, no necesitas leer esta página:** sigue el [README](../README.md#-empieza-aquí-en-5-minutos). Esto es material de consulta para cuando quieras conectar tu IA al repositorio o instalar las skills.
+
+Un **chat** responde a lo que pegas. Un **agente** además tiene herramientas (leer archivos, navegar, ejecutar) y encuentra solo las reglas y las skills en la carpeta. El repositorio funciona con los dos.
 
 ## Ruta común (sirve en todos)
 
-1. Descarga el ZIP del repositorio y descomprímelo (en Windows: clic derecho → «Extraer todo»).
-2. Abre el chat de tu preferencia.
-3. Pega la instrucción del [README](../README.md#la-instrucción-cópiala-tal-cual).
-4. Adjunta: `reglas/reglas-comunes.md` + el `SKILL.md` de la skill que uses + los archivos de `evidencia/`.
+La del [README](../README.md#-empieza-aquí-en-5-minutos): descargar el ZIP, pegar la instrucción y adjuntar reglas, skill y evidencia.
 
 Si tu chat no acepta `.md`, cambia la extensión a `.txt` o copia y pega el contenido.
 
@@ -19,7 +18,7 @@ Solo hay puntero donde la documentación oficial nombra la carpeta. Consulta de 
 
 | Producto | Dónde busca skills en un proyecto (documentación oficial) | Puntero en este repo | Fuente | ¿Probado? |
 |---|---|---|---|---|
-| Claude Code | `.claude/skills/<skill-name>/SKILL.md`, en la carpeta donde lo abres y en las superiores hasta la raíz del repositorio. | `.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) | **Probado** (Claude Code 2.1.332, `claude -p --setting-sources project`): lista las dos skills con su descripción; al invocar `/lead-seo-contenido-eeat`, lo primero que hace es leer `skills/lead-seo-contenido-eeat/SKILL.md` y sigue la skill. |
+| Claude Code | `.claude/skills/<skill-name>/SKILL.md`, en la carpeta donde lo abres y en las superiores hasta la raíz del repositorio. | `.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) | **Probado** (Claude Code 2.1.332, `claude -p --setting-sources project`): listó las dos skills que había entonces, con su descripción; al invocar `/lead-seo-contenido-eeat`, lo primero que hace es leer `skills/lead-seo-contenido-eeat/SKILL.md` y sigue la skill. |
 | Claude (app web / escritorio) | No busca en carpetas: subes la carpeta de la skill en un ZIP. «Ensure the folder name matches your skill's name»; `description` de 200 caracteres como máximo. | Ninguno. Puedes comprimir `skills/<name>/`; las reglas quedan fuera del ZIP, así que adjúntalas en el chat. | [Crear skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) · [Usar skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | **No probado.** |
 | Codex | «Codex scans `.agents/skills` in every directory from your current working directory up to the repository root». | `.agents/skills/` | [Build skills](https://learn.chatgpt.com/docs/build-skills) | **No probado.** |
 | ChatGPT (app) | No busca en carpetas: creas la skill en el chat o en el editor, o «Upload from your computer». | Ninguno. | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | **No probado.** |

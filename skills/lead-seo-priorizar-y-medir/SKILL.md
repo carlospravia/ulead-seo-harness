@@ -5,8 +5,6 @@ description: "Ordena los hallazgos de una auditoría en una tabla de acciones co
 
 # Priorizar y medir (flujo C)
 
-Una skill es un flujo reutilizable: pasos fijos que la IA sigue para una tarea. Este archivo funciona igual si lo adjuntas a un chat o si un agente lo encuentra en la carpeta.
-
 **Antes de empezar, lee y aplica [las reglas comunes](../../reglas/reglas-comunes.md).** En un chat, adjúntalas junto con este archivo.
 
 ## Cuándo usarla

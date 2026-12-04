@@ -66,13 +66,7 @@ Con eso ya funciona en cualquier chat: la adjuntas junto con las reglas y la evi
 
 ## Antes de darla por buena
 
-- [ ] El `name` es igual al nombre de la carpeta, en minúsculas y con guiones.
-- [ ] La `description` dice qué hace **y** cuándo usarla.
-- [ ] Tiene las cinco partes: cuándo usarla, insumos, pasos, entrega y cómo revisar.
-- [ ] Pide leer las reglas comunes antes de empezar.
-- [ ] Cada paso dice quién lo hace y qué produce.
-- [ ] La decisión final es de una persona, no de la IA.
-- [ ] La probaste con un caso real y guardaste el resultado.
+Repasa la lista «Cómo revisar el resultado» de [lead-seo-crear-skill](../skills/lead-seo-crear-skill/SKILL.md#cómo-revisar-el-resultado). Lo esencial: tiene las cinco partes, enlaza las reglas sin copiarlas, la decisión final es de una persona y la probaste con un caso real.
 
 ## Errores frecuentes
 
