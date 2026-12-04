@@ -66,6 +66,8 @@ Este repositorio es una **plantilla**. Con el botón **«Use this template»** �
 
 👉 Paso a paso en [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md).
 
+No hace falta dominar GitHub: puedes [pedirle los cambios a tu IA](guias/crea-tu-propio-arnes.md#que-tu-ia-lo-haga-por-ti) y limitarte a revisarlos y aceptarlos.
+
 ## 💬 Abre tu IA
 
 - [Claude](https://claude.ai)

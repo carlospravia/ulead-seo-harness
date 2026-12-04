@@ -29,6 +29,23 @@ Solo hay puntero donde la documentación oficial nombra la carpeta. Consulta de 
 
 Formato de las skills: el estándar abierto [Agent Skills](https://agentskills.io/specification). `name` en minúsculas con guiones e igual al nombre de la carpeta; `description` dice qué hace la skill y cuándo usarla.
 
+## ¿Qué IA puede escribir en tu GitHub?
+
+El chat de las cuatro IA lee tu repositorio, pero no guarda cambios en él. Para eso cada una tiene un agente aparte. Tú pides el cambio, el agente lo prepara y tú lo revisas y lo aceptas ([guía](../guias/crea-tu-propio-arnes.md#que-tu-ia-lo-haga-por-ti)).
+
+Consulta de documentación: **4 de diciembre de 2026**. Las citas son literales.
+
+| IA | En el chat | Quién escribe en tu GitHub | Cómo le das permiso | Plan | ¿Probado? |
+|---|---|---|---|---|---|
+| Claude | Solo lee: «We do not retrieve commit history, PRs, or other metadata» ([GitHub en el chat](https://support.claude.com/en/articles/10167454-using-the-github-integration)). | Claude Code en la nube (claude.ai/code o la app de escritorio): «pushes its branch to GitHub» y botón «Create PR» ([inicio rápido](https://code.claude.com/docs/en/web-quickstart)). | «claude.ai/code sends you to GitHub's authorization page»; para repositorios privados, la app de Claude en GitHub. | «available on Pro, Max, Ultra, and Team plans» ([Claude Code en la web](https://code.claude.com/docs/en/claude-code-on-the-web)). | Nube: **no probado**. Claude Code de escritorio en la computadora (pide Git y `gh`): **probado**; con él se hicieron las ramas y los cambios de este repositorio. |
+| ChatGPT | Solo lee: «only lets you read from your repositories» ([GitHub en ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)). | Codex en la nube, desde la web o la app de escritorio: «commit or open a pull request when you're ready» ([Codex en la nube](https://learn.chatgpt.com/docs/cloud)). | «Connect GitHub if prompted» ([entornos](https://learn.chatgpt.com/docs/environments/cloud-environments.md)). La página no detalla los permisos (pendiente de comprobar). | Codex en la nube: «It is not included with Free or Go» ([Codex con tu plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)). | **No probado.** |
+| Gemini | Solo lee: entre lo que no puede hacer figura «Write to a code repository» ([importar código](https://support.google.com/gemini/answer/16176929)). | Jules, el agente web de Google: «click Create branch to push the changes». El pull request lo abres tú desde GitHub ([tareas](https://jules.google/docs/running-tasks/)). | «Click Connect to GitHub account» y «Choose all or specific repos» ([Jules](https://jules.google/docs/)). | Nivel base de 15 tareas diarias; la página no indica precio ([límites](https://jules.google/docs/usage-limits/)). | **No probado.** |
+| Grok | Conector para buscar y resumir: «Connect your repositories, issues, and pull requests». La página no dice que escriba ([conectores](https://grok.com/news/grok-connectors)). | Agentes en la nube de Grok Build: «Create PRs and leave review comments» ([GitHub en Grok Build](https://docs.grok.com/build/agents-window/integrations/github)). | «Connect» junto a GitHub y «Selected repositories». La página pide permisos de administrador: no queda claro si sirve con una cuenta personal (pendiente de comprobar). | «available on eligible paid plans» ([agentes en la nube](https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents)). | **No probado.** |
+
+Lo que ninguna documenta: crear un repositorio nuevo desde una plantilla. Ese clic lo haces tú ([GitHub Docs](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)). Claude lo dice de forma expresa: «Cloud sessions work with existing GitHub repositories».
+
+El permiso siempre se da en la página de GitHub, nunca pegando una contraseña o una clave en el chat.
+
 ## Por proveedor
 
 Leyenda de «qué probé realmente»: **probado** = lo ejecuté al preparar este repositorio · **no probado** = respaldado solo por la documentación oficial citada.
