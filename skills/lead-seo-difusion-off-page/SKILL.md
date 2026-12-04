@@ -35,7 +35,7 @@ Si faltan la pieza o los candidatos, pídelos antes de empezar. Lo que la person
    - **Relación**: solo lo que la persona escribió. Si falta, `[PENDIENTE]`.
    - **Celdas**: una idea, 12 palabras como máximo, con palabras sencillas. Las marcas van cortas y su detalle va en «Decisiones pendientes para la persona». Las marcas no se quitan nunca.
    - **Prioridad**: es una propuesta. Di tu criterio en una frase, debajo de la tabla. Sin promesas de enlaces, posiciones ni tráfico.
-2. **Revisión crítica (IA, una sola vez).** Lista objeciones numeradas: marcas de la pieza que siguen abiertas y la vuelven difícil de ofrecer, razones sin evidencia, pedidos con riesgo, candidatos a los que la pieza no les sirve. Solo objeta. Termina pidiendo dos cosas: a quién contactar y qué pedirle.
+2. **Revisión crítica (IA, una sola vez).** Lista objeciones numeradas: marcas de la pieza que siguen abiertas y la vuelven difícil de ofrecer, razones sin evidencia, pedidos con riesgo, candidatos a los que la pieza no les sirve. Solo objeta. Termina pidiendo tres cosas: a quién contactar, qué pedirle y quién lo hace.
 3. **Decisión (Persona).** Eliges a quién contactar, qué pedirle y quién lo hace.
 4. **Entrega (IA).** En cuanto la persona responda, entrega el documento completo sin esperar a que lo pida: la tabla entera con solo los cambios que pidió y la revisión crítica tal cual, con «(resuelta: …)» donde corresponda. Lo que no respondió sigue como `[PENDIENTE]` y lo preguntas otra vez al final.
 
