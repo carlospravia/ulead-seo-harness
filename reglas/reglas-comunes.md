@@ -1,7 +1,7 @@
 # Reglas comunes (R1–R6)
 
 Adjunta este archivo junto con la skill (flujo) y la evidencia cada vez que le pidas algo a la IA.
-Las reglas valen para las dos skills. Si una regla choca con un pedido, gana la regla.
+Las reglas valen para todas las skills. Si una regla choca con un pedido, gana la regla.
 
 ## R1 · Cita la evidencia
 

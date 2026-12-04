@@ -47,14 +47,16 @@ Tú pones las reglas y la evidencia; la IA trabaja con eso; tú revisas y decide
 | Solo probar | Sigue [Empieza aquí en 5 minutos](#-empieza-aquí-en-5-minutos) con la [skill de auditoría (flujo A)](skills/auditoria-on-page/SKILL.md) y compara con su [ejemplo resuelto](skills/auditoria-on-page/ejemplo-resuelto.md). |
 | Cambiar una regla | Sigue [guias/extender-el-arnes.md](guias/extender-el-arnes.md): desactiva una regla, repite el caso y compara los resultados. |
 | Tener mi propio arnés | Sigue [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md): saca tu copia con «Use this template» y cámbiale la evidencia, las reglas y las skills. |
+| Crear mi propia skill | Sigue [guias/crea-tu-propia-skill.md](guias/crea-tu-propia-skill.md): un método en cinco pasos, con una plantilla en blanco y una skill que te entrevista y la redacta contigo. |
 | Conectar mi IA | Mira [integraciones/README.md](integraciones/README.md): qué archivo lee cada asistente y qué pide cada plan, con enlaces a la documentación oficial. |
 
-## 📂 Las dos skills
+## 📂 Las skills
 
 | Skill (flujo) | Para qué | Archivos |
 |---|---|---|
 | `auditoria-on-page` · flujo A | Revisar una URL y sacar hallazgos con evidencia. | [skill](skills/auditoria-on-page/SKILL.md) · [plantilla](skills/auditoria-on-page/plantilla.md) · [ejemplo](skills/auditoria-on-page/ejemplo-resuelto.md) |
 | `contenido-eeat` · flujo B | Escribir una pieza corta con E-E-A-T, defendible afirmación por afirmación. | [skill](skills/contenido-eeat/SKILL.md) · [plantilla](skills/contenido-eeat/plantilla.md) · [ejemplo](skills/contenido-eeat/ejemplo-resuelto.md) |
+| `crear-skill` | Convertir una tarea que repites en una skill nueva: la IA te entrevista y redacta el `SKILL.md`. | [skill](skills/crear-skill/SKILL.md) · [plantilla](skills/crear-skill/plantilla.md) · [ejemplo](skills/crear-skill/ejemplo-resuelto.md) |
 
 Pregunta de la clase: «¿Qué debe comprobar una persona para saber si el alimento para perros senior le sirve a su perro?»
 
@@ -96,6 +98,7 @@ Este repositorio funciona con los dos: en un chat adjuntas los archivos; un agen
 ## 📚 Qué más hay
 
 - [guias/crea-tu-propio-arnes.md](guias/crea-tu-propio-arnes.md): crea tu copia y hazla crecer.
+- [guias/crea-tu-propia-skill.md](guias/crea-tu-propia-skill.md): el método para escribir tus propias skills.
 - [guias/extender-el-arnes.md](guias/extender-el-arnes.md): cambia una regla, repite el caso y compara.
 - [guias/patron-priorizar-y-medir.md](guias/patron-priorizar-y-medir.md): patrón para la Clase 5.
 - [hooks/](hooks/README.md): una comprobación automática (demo).
