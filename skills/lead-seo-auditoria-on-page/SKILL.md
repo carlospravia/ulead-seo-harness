@@ -5,11 +5,9 @@ description: "Audita una página (URL) con evidencia citada [E#]: contenido, tit
 
 # Auditoría on-page con evidencia (flujo A)
 
-Una skill es un flujo reutilizable: pasos fijos que la IA sigue para una tarea. Este archivo funciona igual si lo adjuntas a un chat o si un agente lo encuentra en la carpeta.
-
 **Antes de empezar, lee y aplica [las reglas comunes](../../reglas/reglas-comunes.md).** En un chat, adjúntalas junto con este archivo.
 
-## Cuándo usarlo
+## Cuándo usarla
 
 Cuando quieres revisar una página concreta (una URL) y obtener una lista corta de hallazgos que puedas defender con evidencia.
 

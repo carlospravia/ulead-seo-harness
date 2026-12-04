@@ -1,79 +1,69 @@
 # Ejemplo resuelto · Flujo C con el alimento senior de PataClub
 
-> **Ejemplo didáctico, salida de IA sin editar.** Claude Sonnet vía Claude Code 2.1.332 (`claude -p`), 4 de diciembre de 2026, invocando `/lead-seo-priorizar-y-medir`. Una sola corrida; solo se convirtieron en enlaces las dos rutas de los insumos. Sitio, producto y la persona «Marta Solís» son ficticios.
+> **Ejemplo didáctico, salida de IA sin editar.** Claude Sonnet vía Claude Code 2.1.332, 4 de diciembre de 2026, invocando `/lead-seo-priorizar-y-medir`. Una conversación de dos mensajes; aquí está la entrega final, sin su título. Sitio, producto y la persona «Marta Solís» son ficticios.
 
-El pedido fue: «Usa los hallazgos de la corrida 2 (las 7 filas) del ejemplo de auditoría y la evidencia. Del equipo solo sé esto: el contenido de las fichas lo edita Marta Solís y un cambio de texto le toma menos de una hora; los cambios de código los hace un proveedor externo y no sé cuánto tardan. Hoy es 4 de diciembre de 2026.»
+**Primer mensaje de la persona:** «Usa los hallazgos de la corrida 2 (las 7 filas) del [ejemplo de auditoría](../lead-seo-auditoria-on-page/ejemplo-resuelto.md) y la [evidencia](../../evidencia/pataclub-alimento-senior/fuentes.md). Del equipo solo sé esto: el contenido de las fichas lo edita Marta Solís y corregir la pregunta frecuente le toma menos de una hora; los cambios de código los hace un proveedor externo y no sé cuánto tardan. Hoy es 4 de diciembre de 2026.»
 
-Fíjate en tres cosas: el esfuerzo solo aparece donde la persona lo dijo, ninguna fila promete posiciones y las fechas que nadie dio quedaron como `[PENDIENTE: …]`. Las celdas salieron largas: después de esta corrida se añadió a la skill la regla de celdas cortas, que no se volvió a probar.
+**Segundo mensaje, tras la propuesta de la IA:** «Subí la advertencia para perros con enfermedades al puesto 2. En las dos frases, la de veterinarios y la de articulaciones, las retiramos. La pregunta frecuente la revisamos el 11 de diciembre de 2026. Lo demás no lo sé todavía.»
+
+Fíjate en que el esfuerzo y el responsable aparecen solo donde la persona los dijo, y en que lo que no respondió vuelve como pregunta al final.
 
 ---
 
-Informe en la respuesta, sin archivos guardados. Fecha: 4 de diciembre de 2026. Sigue el flujo C (`skills/lead-seo-priorizar-y-medir/SKILL.md`) y las reglas R1–R6.
+## Insumos
 
-## 1. Insumos
+- Hallazgos: las 7 filas de la corrida 2 de skills/lead-seo-auditoria-on-page/ejemplo-resuelto.md (E1–E8).
+- Lo que sé del equipo: [E10] y [E11].
+- Fecha de hoy: 4 de diciembre de 2026.
 
-- **Hallazgos:** las 7 filas de la corrida 2 de [el ejemplo de auditoría](../lead-seo-auditoria-on-page/ejemplo-resuelto.md).
-- **Evidencia:** [fuentes.md](../../evidencia/pataclub-alimento-senior/fuentes.md), E1–E8, consultada el 3 dic 2026. La corrida 2 no usa E9.
-- **Equipo (lo único que dijiste):**
-  - Marta Solís edita el contenido de las fichas.
-  - Un cambio de texto le toma menos de una hora.
-  - Los cambios de código los hace un proveedor externo, y no se sabe cuánto tardan.
-- **Fecha de hoy:** 4 dic 2026. La evidencia refleja la página al 3 dic 2026.
+## Tabla de acciones
 
-## 2. Tabla de acciones
+El hallazgo del `aggregateRating` pide dos cosas, así que son dos filas: 8 acciones de 7 hallazgos.
 
-El esfuerzo «Bajo» solo se asignó a las ediciones de texto que Marta hace en menos de una hora. El resto queda `[PENDIENTE]`, porque no lo dijiste. Toda fila marcada `[EXPERTO]` conserva la marca de la auditoría.
+| Prioridad | Acción | Impacto | Esfuerzo | Cómo comprobarlo y cuándo | Responsable |
+|---|---|---|---|---|---|
+| 1 | Corregir la pregunta frecuente «apto para todos los perros mayores» | Alto: contradice «7 años o más» y «hasta 25 kg» [E3][E5] | Menos de una hora [E10] | La respuesta repite 7 años y 25 kg. 11 dic 2026 [E11] | Marta Solís [E10] |
+| 2 | Añadir advertencia sobre perros con enfermedades y consulta al veterinario | Alto: riesgo para perros con condiciones de salud [E1]–[E5] | [PENDIENTE] | La ficha muestra la advertencia, revisada por el profesional. Fecha: [PENDIENTE] | [PENDIENTE] [EXPERTO: veterinario] |
+| 3 | Retirar la frase «Recomendado por veterinarios» | Alto: autoridad sin fuente ni nombre [E1] | [PENDIENTE] | La frase ya no aparece en la ficha. Fecha: [PENDIENTE] | [PENDIENTE] |
+| 4 | Retirar la frase «ayudan a mantener articulaciones sanas» | Medio: promesa de salud sin cantidades ni fuente [E2][E3] | [PENDIENTE] | La frase ya no aparece en la ficha. Fecha: [PENDIENTE] | [PENDIENTE] [EXPERTO: veterinario o nutricionista animal] |
+| 5 | Confirmar si existen las 126 reseñas declaradas | Medio: decide si se quita el marcado o se publican reseñas [E7] | [PENDIENTE] | Tienes la respuesta del equipo de la tienda por escrito. Fecha: [PENDIENTE] | [PENDIENTE] |
+| 6 | Quitar `aggregateRating` del código de la ficha | Alto: el marcado declara reseñas que la página no muestra [E7][E1]–[E5] | [PENDIENTE] | En «Ver código fuente», buscar `aggregateRating`: ya no aparece. Fecha: [PENDIENTE] | [PENDIENTE] |
+| 7 | Confirmar con el fabricante si es alimento completo y balanceado | Medio: la ficha no dice si basta como dieta única [E3] | [PENDIENTE] | Tienes la confirmación del fabricante por escrito. Fecha: [PENDIENTE] | [PENDIENTE] |
+| 8 | Añadir guía de transición desde el alimento anterior | Medio: falta una respuesta clave de compra [E4] | [PENDIENTE] | La ficha muestra la guía, revisada por el profesional. Fecha: [PENDIENTE] | [PENDIENTE] [EXPERTO: veterinario] |
 
-| # | Acción (hallazgo) | Impacto | Esfuerzo | Prioridad | Métrica | Cómo y cuándo medir | Responsable |
-|---|---|---|---|---|---|---|---|
-| A | Corregir la FAQ «¿Sirve para cualquier perro mayor?» para que repita los límites de la ficha: 7+ años y hasta 25 kg. | **Alto.** La FAQ dice «apto para todos los perros mayores» [E5] y la ficha limita a «hasta 25 kg» [E3]. Quien tiene un perro grande puede comprar lo que no le corresponde. | **Bajo** (texto; Marta, menos de 1 h) | **1** | La FAQ y la ficha dicen lo mismo sobre edad y peso. | Revisión manual de la ficha publicada. Línea base: texto de [E5] y [E3] al 3 dic 2026. `[PENDIENTE: fecha de revisión; quien coordina]` | Marta Solís |
-| B | Retirar «Recomendado por veterinarios» del resumen. Si luego se consigue una fuente verificable, se puede volver a poner con ella. | **Alto.** Afirmación de autoridad sin respaldo en la evidencia [E1]; no hay fuente externa ni veterinario con nombre. | **Bajo** (texto; Marta, menos de 1 h) | **2** | La frase ya no aparece en la ficha, o aparece con su fuente visible. | Revisión manual del resumen. Línea base: [E1] al 3 dic 2026. `[PENDIENTE: fecha de revisión; quien coordina]` | Marta Solís |
-| C | Quitar `aggregateRating` (4,8 / 126 reseñas) del JSON-LD hasta que existan reseñas reales visibles en la página. | **Medio.** El marcado declara reseñas que la página no muestra [E7]; no hay reseñas visibles [E1]–[E5]. Es un riesgo de incumplir las directrices de datos estructurados de Google, citadas en la auditoría. | `[PENDIENTE: estimación de esfuerzo; quién puede darla]` (código; proveedor externo) | **3** | El JSON-LD de la página ya no contiene `aggregateRating`. | Ver el código fuente de la página (como [E7]). Línea base: [E7] al 3 dic 2026. `[PENDIENTE: fecha de revisión; quien coordina]` | `[PENDIENTE: responsable; quien coordina]` (el proveedor aporta la persona). `[PENDIENTE: ¿existen esas 126 reseñas?; lo confirma el equipo de la tienda]` |
-| D | Añadir una advertencia para perros con enfermedades (p. ej., renales) y sugerir consulta veterinaria. | **Alto.** Ninguna sección lo menciona [E1]–[E5]; riesgo para perros con condiciones de salud. | **Bajo** solo para escribir y publicar el texto (Marta). `[PENDIENTE: tiempo de la revisión experta; quién puede darlo]` | **4** | La ficha incluye la advertencia, y consta quién la revisó. | Revisión manual de la ficha. Línea base: ausencia en [E1]–[E5] al 3 dic 2026. `[PENDIENTE: fecha de revisión; quien coordina]` | Marta Solís (edición). `[EXPERTO: revisar el texto de la advertencia; veterinario]`. `[PENDIENTE: nombre del veterinario; quien coordina]` |
-| E | Reformular o respaldar la frase «ayudan a mantener articulaciones sanas»: declarar cantidades y fuente de glucosamina/condroitina, o quitar la promesa. | **Medio.** Promesa de salud sin cantidades ni fuente [E2]; los ingredientes no traen cantidades [E3]. | **Bajo** solo para la edición (Marta). `[PENDIENTE: tiempo de la revisión experta y de obtener las cantidades; quién puede darlo]` | **5** | La frase en la ficha coincide con lo que respalda una fuente citada, o ya no está. | Revisión manual de la descripción. Línea base: [E2] y [E3] al 3 dic 2026. `[PENDIENTE: fecha de revisión; quien coordina]` | Marta Solís (edición). `[EXPERTO: revisar la afirmación y las cantidades; veterinario o nutricionista animal]`. `[PENDIENTE: nombre del experto; quien coordina]` |
-| F | Declarar si el alimento es completo y balanceado, una vez confirmado por el fabricante. | **Medio.** La persona no sabe si basta como dieta única; las especificaciones no lo declaran [E3]. | `[PENDIENTE: estimación de esfuerzo; quién puede darla]` (depende de la respuesta del fabricante) | **6** | Las especificaciones de la ficha incluyen la declaración, respaldada por una confirmación del fabricante. | Revisión manual de la ficha. Línea base: ausencia en [E3] al 3 dic 2026. `[PENDIENTE: fecha de revisión; quien coordina]` | `[PENDIENTE: responsable de contactar al fabricante; quien coordina]`. Marta Solís puede editar el texto cuando haya respuesta. `[PENDIENTE: confirmar con el fabricante si es completo y balanceado]` |
-| G | Añadir una guía de transición desde el alimento anterior. | **Medio.** La ficha solo trae la ración diaria [E4]; falta una respuesta clave para la compra. | **Bajo** solo para la edición (Marta). `[PENDIENTE: tiempo de la revisión experta; quién puede darlo]` | **7** | La ficha incluye la guía y consta quién la revisó. | Revisión manual de la ficha. Línea base: [E4] al 3 dic 2026. `[PENDIENTE: fecha de revisión; quien coordina]` | Marta Solís (edición). `[EXPERTO: revisar la guía de transición; veterinario]`. `[PENDIENTE: nombre del veterinario; quien coordina]` |
+**Criterio de prioridad (propuesta):** primero lo que puede dañar a quien compra, luego lo que ya tiene responsable y esfuerzo conocido, y al final lo que depende de terceros o de respuestas pendientes. La persona subió la advertencia sobre perros con enfermedades al puesto 2.
 
-## 3. Criterio de prioridad (propuesta)
+## Revisión crítica
 
-Primero lo que corrige un riesgo ya visible para quien compra y no depende de nadie más. Esas son A y B, que además caben en menos de una hora de Marta. Después va lo que depende de un tercero, como el proveedor de código, el experto o el fabricante. Dentro de eso, el riesgo de salud (D) va antes que las mejoras de información (E, F, G). Los impactos son mi juicio sobre la evidencia, no una medición.
+1. **Retirar «Recomendado por veterinarios» o añadir su fuente visible** son dos caminos distintos. (resuelta: se retira la frase.)
+2. **Añadir advertencia sobre perros con enfermedades**, **reformular «ayudan a mantener articulaciones sanas»** y **añadir guía de transición** dependen de una revisión veterinaria sin profesional con nombre. (parcialmente resuelta: la frase de articulaciones se retira, así que ya no se reformula. La advertencia y la guía de transición siguen dependiendo del profesional.)
+3. **Quitar `aggregateRating` del código de la ficha** y **confirmar si existen las 126 reseñas** se condicionan entre sí. Si las reseñas existen, quizá prefieras publicarlas en lugar de quitar el marcado. (sin resolver.)
+4. El impacto de **quitar `aggregateRating`** se apoya en E7 y en que la ficha no muestra reseñas. La política de Google que citaba el ejemplo no está en la evidencia, así que no se usó.
+5. La comprobación de **quitar `aggregateRating`** exige abrir el código fuente. ¿Puedes hacerlo tú? (sin resolver.)
+6. Marta Solís edita el contenido de las fichas, pero solo se le asignó la pregunta frecuente. ¿Edita también **retirar «Recomendado por veterinarios»**, **retirar «ayudan a mantener articulaciones sanas»**, **añadir advertencia sobre perros con enfermedades** y **añadir guía de transición**, y cuánto le toma cada una? (sin resolver.)
+7. Los cambios de código del proveedor externo no tienen esfuerzo conocido, y un proveedor no es un responsable. Falta la persona de contacto para **quitar `aggregateRating` del código de la ficha**. (sin resolver.)
+8. Ninguna acción tiene fecha, salvo la de **corregir la pregunta frecuente**. (parcialmente resuelta: 11 de diciembre de 2026 para esa acción; las demás siguen sin fecha.)
 
-## 4. Revisión crítica (una sola vez, solo objeciones)
+## Mis decisiones
 
-1. **B** son dos opciones: retirar la frase o conseguir la fuente. La tabla toma «retirar». Si se prefiere conseguir la fuente, el esfuerzo deja de ser Bajo y pasa a `[PENDIENTE]`.
-2. **D, E y G** en realidad son dos pasos cada una: revisión experta y edición. El «Bajo» cubre solo la edición, así que el esfuerzo real de estas filas es desconocido.
-3. **E** mezcla dos caminos: conseguir cantidades con fuente, o quitar la promesa. Cuál aplica depende de datos que la evidencia no tiene.
-4. **C** depende de dos pendientes: si las 126 reseñas existen y cuánto tarda el proveedor. Si existen, la acción pasaría de «quitar» a «mostrar», y la prioridad 3 podría cambiar.
-5. **F** tiene prioridad 6 sin saber cuándo responderá el fabricante; podría subir o bajar según eso.
-6. Las prioridades 4 a 7 dependen de un experto aún sin nombre. Sin ese nombre no se puede fijar una fecha.
-7. Los impactos «Alto» de A, B y D se apoyan en la ausencia de respaldo en la evidencia. No hay evidencia de daño real ni de cuántas personas lo ven.
-8. Las métricas de D, E y G («consta quién la revisó») se pueden comprobar solo si alguien registra el nombre del revisor. Hoy nadie lo registra.
-9. Ninguna fila tiene fecha de revisión, porque no diste fechas.
-10. La corrida 2 no incluye E9. El rastreo opcional mostró `noindex, follow` en `X-Robots-Tag` (ver «Nota · Si añades Screaming Frog» en `ejemplo-resuelto.md`). No es uno de los 7 hallazgos, así que no hay acción para él. Si E9 es real, la página no se indexaría y las demás acciones perderían parte de su sentido.
-
-## 5. Tus decisiones
-
-Todavía no hay decisiones tomadas. La tabla es una propuesta.
+- La advertencia sobre perros con enfermedades pasa al puesto 2. El resto del orden queda como se propuso.
+- Se retiran las frases «Recomendado por veterinarios» y «ayudan a mantener articulaciones sanas».
+- La pregunta frecuente se revisa el 11 de diciembre de 2026.
+- Todo lo demás: la persona no lo sabe todavía.
 
 ## Evidencia
 
-Fuente: `evidencia/pataclub-alimento-senior/fuentes.md`. Solo aparecen las citadas aquí.
-
-- **[E1] Ficha · Resumen:** «Recomendado por veterinarios», precio, stock, SKU.
-- **[E2] Ficha · Descripción:** glucosamina, condroitina, aceite de pescado.
-- **[E3] Ficha · Especificaciones:** 7 años o más, hasta 25 kg, ingredientes sin cantidades.
-- **[E4] Ficha · Ración diaria:** tabla de peso a gramos.
-- **[E5] Ficha · Preguntas frecuentes:** «Sí, es apto para todos los perros mayores».
-- **[E7] Código HTML · Datos estructurados:** `aggregateRating` 4,8 con 126 reseñas.
-
-No hay fuente externa, reseñas visibles ni cantidades de glucosamina o condroitina.
+- E1 a E8: evidencia/pataclub-alimento-senior/fuentes.md, con la misma numeración (ficha visible E1–E5, código HTML E6–E8). Consulta del 3 de diciembre de 2026.
+- E9 (Screaming Frog) no se usó.
+- E10: dicho por la persona, 4 de diciembre de 2026. «El contenido de las fichas lo edita Marta Solís; corregir la pregunta frecuente le toma menos de una hora; los cambios de código los hace un proveedor externo y no se sabe cuánto tardan.»
+- E11: dicho por la persona, 4 de diciembre de 2026. Subió la advertencia sobre perros con enfermedades al puesto 2, retira las frases de veterinarios y de articulaciones, y revisa la pregunta frecuente el 11 de diciembre de 2026.
 
 ## Decisiones pendientes para la persona
 
-- ¿Confirmas el orden propuesto (A a G) o lo cambias?
-- En B: ¿se retira la frase o se busca la fuente?
-- ¿Quién coordina y quién es el veterinario o nutricionista que revisa D, E y G?
-- ¿Cuáles son las fechas de revisión de cada acción, que no se dieron?
-- En C: ¿existen las 126 reseñas? ¿Quién del proveedor hace el cambio y cuánto tarda?
-- En F: ¿quién contacta al fabricante?
-- ¿Se verifica el `noindex` de E9 antes de invertir en el resto?
+1. ¿Quién es el veterinario o profesional que revisa las acciones marcadas `[EXPERTO]`? Si más adelante quieres volver a una frase de articulaciones, esa revisión sigue haciendo falta.
+2. ¿Se quita `aggregateRating` ya, o se publican primero reseñas reales, si existen?
+3. ¿Quién del proveedor externo hace el cambio de código, y quién se lo pide?
+4. ¿Quién hace las dos retiradas de frases, y cuánto y para cuándo? ¿Es Marta Solís?
+5. ¿Quién da y para cuándo la advertencia sobre perros con enfermedades, la guía de transición y la confirmación del fabricante?
+6. ¿Quién confirma si existen las 126 reseñas?
+7. ¿Puedes hacer tú la comprobación en el código fuente de la ficha?

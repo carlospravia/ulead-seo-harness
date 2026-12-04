@@ -20,11 +20,11 @@ La persona también quería «de paso el title». Son dos tareas: se deja el tit
 
 ## La skill que resulta
 
-Archivo: `skills/meta-description/SKILL.md`
+Archivo: `skills/pataclub-meta-description/SKILL.md`
 
 ```markdown
 ---
-name: meta-description
+name: pataclub-meta-description
 description: "Propone tres meta descriptions para una ficha de producto, cada dato con su evidencia [E#]. Úsala para escribir o mejorar la meta description de una página."
 ---
 
@@ -63,6 +63,7 @@ Si falta un insumo, pídelo antes de empezar.
 
 Un archivo Markdown con: insumos · datos · tabla de opciones · revisión crítica · tu decisión · evidencia numerada.
 Guárdalo en `informes/` con un nombre como `meta-description-<producto>-<fecha>.md`.
+Al final, la sección «Decisiones pendientes para la persona».
 
 ## Cómo revisar el resultado
 
@@ -76,7 +77,7 @@ Guárdalo en `informes/` con un nombre como `meta-description-<producto>-<fecha>
 
 | Comprobación | Resultado |
 |---|---|
-| `name` igual a la carpeta | Sí: `meta-description`. |
+| `name` igual a la carpeta | Sí: `pataclub-meta-description`. |
 | `description` dice qué hace y cuándo, en 200 caracteres o menos | Sí. |
 | Cinco partes | Sí. |
 | Cada paso dice quién lo hace y qué produce | Sí. |

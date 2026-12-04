@@ -5,13 +5,11 @@ description: "Redacta una pieza corta con E-E-A-T, afirmación por afirmación, 
 
 # Contenido E-E-A-T con evidencia (flujo B)
 
-Una skill es un flujo reutilizable: pasos fijos que la IA sigue para una tarea. Este archivo funciona igual si lo adjuntas a un chat o si un agente lo encuentra en la carpeta.
-
 **Antes de empezar, lee y aplica [las reglas comunes](../../reglas/reglas-comunes.md).** En un chat, adjúntalas junto con este archivo.
 
 E-E-A-T: experiencia, pericia (expertise), autoridad y confiabilidad. Aquí lo usamos de forma práctica: que cada afirmación tenga respaldo y que se vea qué falta.
 
-## Cuándo usarlo
+## Cuándo usarla
 
 Cuando necesitas una pieza corta (respuesta, sección de página, guía) que una persona pueda defender afirmación por afirmación.
 
@@ -30,7 +28,7 @@ Si falta un insumo, pídelo antes de empezar y di cuáles necesitas. Sin hechos 
 
 ## Pasos
 
-Hay cuatro roles, en este orden: **Estudiante** define la pregunta y aporta evidencia → **IA** prepara el borrador → **Revisor** busca afirmaciones sin respaldo → **Estudiante** toma la decisión editorial.
+Hay cuatro roles, en este orden: **Persona** define la pregunta y aporta evidencia → **IA** prepara el borrador → **Revisor** busca afirmaciones sin respaldo → **Persona** toma la decisión editorial.
 
 1. **Borrador (IA).** Escribe una pieza de 150–250 palabras que responda la pregunta para esa audiencia. Cada afirmación lleva `[E#]` o la marca que indiquen las reglas.
 2. **Tabla de afirmaciones (IA).** Una fila por afirmación:
@@ -39,11 +37,12 @@ Hay cuatro roles, en este orden: **Estudiante** define la pregunta y aporta evid
    |---|---|
 
 3. **Revisión crítica (IA en rol de Revisor, una sola vez).** Relee borrador y evidencia. Lista objeciones numeradas: afirmaciones sin respaldo, contradicciones entre fuentes, lo que falta para responder la pregunta, temas que requieren experto. No reescribas la pieza: solo objeta.
-4. **Decisión (Estudiante).** Para cada objeción anota «acepto» o «rechazo» y por qué, en una línea. Tú decides qué se publica.
+4. **Decisión (Persona).** Para cada objeción anota «acepto» o «rechazo» y por qué, en una línea. Tú decides qué se publica.
 
 ## Entrega
 
 Un archivo Markdown con: insumos · borrador · tabla de afirmaciones · revisión crítica · tus decisiones · evidencia numerada.
+Al final, la sección «Decisiones pendientes para la persona».
 Guárdalo en [informes/](../../informes/README.md) con un nombre como `contenido-<tema>-<fecha>.md`.
 
 ## Cómo revisar el resultado
