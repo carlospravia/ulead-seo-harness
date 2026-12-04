@@ -19,7 +19,7 @@ Solo hay puntero donde la documentación oficial nombra la carpeta. Consulta de 
 
 | Producto | Dónde busca skills en un proyecto (documentación oficial) | Puntero en este repo | Fuente | ¿Probado? |
 |---|---|---|---|---|
-| Claude Code | `.claude/skills/<skill-name>/SKILL.md`, en la carpeta donde lo abres y en las superiores hasta la raíz del repositorio. | `.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) | **Probado** (Claude Code 2.1.332, `claude -p --setting-sources project`): lista las dos skills con su descripción; al invocar `/contenido-eeat`, lo primero que hace es leer `skills/contenido-eeat/SKILL.md` y sigue la skill. |
+| Claude Code | `.claude/skills/<skill-name>/SKILL.md`, en la carpeta donde lo abres y en las superiores hasta la raíz del repositorio. | `.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) | **Probado** (Claude Code 2.1.332, `claude -p --setting-sources project`): lista las dos skills con su descripción; al invocar `/lead-seo-contenido-eeat`, lo primero que hace es leer `skills/lead-seo-contenido-eeat/SKILL.md` y sigue la skill. |
 | Claude (app web / escritorio) | No busca en carpetas: subes la carpeta de la skill en un ZIP. «Ensure the folder name matches your skill's name»; `description` de 200 caracteres como máximo. | Ninguno. Puedes comprimir `skills/<name>/`; las reglas quedan fuera del ZIP, así que adjúntalas en el chat. | [Crear skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) · [Usar skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | **No probado.** |
 | Codex | «Codex scans `.agents/skills` in every directory from your current working directory up to the repository root». | `.agents/skills/` | [Build skills](https://learn.chatgpt.com/docs/build-skills) | **No probado.** |
 | ChatGPT (app) | No busca en carpetas: creas la skill en el chat o en el editor, o «Upload from your computer». | Ninguno. | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | **No probado.** |
@@ -45,6 +45,39 @@ Consulta de documentación: **4 de diciembre de 2026**. Las citas son literales.
 Lo que ninguna documenta: crear un repositorio nuevo desde una plantilla. Ese clic lo haces tú ([GitHub Docs](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)). Claude lo dice de forma expresa: «Cloud sessions work with existing GitHub repositories».
 
 El permiso siempre se da en la página de GitHub, nunca pegando una contraseña o una clave en el chat.
+
+## Cómo pedir una skill por su nombre y ver cuáles tienes
+
+Dos frases que puedes escribir en cualquier IA:
+
+- **Para usar una:** «Usa la skill `lead-seo-contenido-eeat` para…»
+- **Para ver cuáles hay:** «¿Qué skills tienes disponibles en esta sesión?»
+
+Pedirla por su nombre solo funciona si la skill está **instalada** en esa herramienta. Si trabajas adjuntando archivos en un chat, no hay nada instalado: adjunta la skill y las reglas y escribe «Sigue paso a paso el flujo adjunto».
+
+Lo que dice la documentación oficial de cada herramienta (consulta: 4 de diciembre de 2026):
+
+| Producto | Pedirla por su nombre | Ver las que tienes | Fuente | ¿Probado? |
+|---|---|---|---|---|
+| Claude (app web / escritorio) | La nombras en el pedido. Ejemplo oficial: «Use my brand guidelines skill to create a presentation». No hay comando con barra. | **Customize** → **Skills**: «All your skills are listed in Customize > Skills». | [Usar skills](https://support.claude.com/en/articles/12512180-using-skills-in-claude) | **No probado.** |
+| Claude Code | `/nombre-de-la-skill` al inicio del mensaje: «you can invoke one directly with `/skill-name`». | Escribe `/` para ver el menú, o `/skills`. | [Skills](https://code.claude.com/docs/en/skills) | **Probado** (Claude Code 2.1.332): `/lead-seo-priorizar-y-medir` ejecutó la skill. `/skills` no se probó. |
+| ChatGPT (app) | [PENDIENTE: la ayuda oficial no documenta cómo pedirla por nombre; solo dice que ChatGPT la usa cuando le sirve] | Barra lateral → **Plugins** → pestaña **Skills** → sección «Installed». | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | **No probado.** |
+| Codex | `$nombre-de-la-skill`: «run `/skills` or type `$` to mention a skill». | `/skills`. | [Build skills](https://learn.chatgpt.com/docs/build-skills) | **No probado.** |
+| Gemini (app) | Escribe `/` y elige la skill: «`/` (or `@`, if you have the updated shortcut)». | **Customize** → **Skills**. | [Skills en Gemini](https://support.google.com/gemini/answer/17094296) | **No probado.** |
+| Grok Build | `/nombre-de-la-skill`: «User-invocable skills also appear as slash commands». | `/skills` abre el gestor de extensiones, donde están las skills junto con plugins y hooks. | [Skills, plugins y marketplaces](https://docs.grok.com/build/features/skills-plugins-marketplaces) | **No probado.** |
+| Grok (app) | [PENDIENTE: no documentado en la página oficial consultada] | [PENDIENTE: no documentado] | [Grok Skills](https://grok.com/news/grok-skills) | **No probado.** |
+
+Planes, según las mismas páginas: Claude, «Free, Pro, Max, Ultra, Team, and Enterprise» (con ejecución de código activada); ChatGPT, solo Business, Enterprise, Healthcare y Edu; Gemini pide tener 18 años o más y no nombra planes; Grok app no indica planes. Los planes cambian: abre la fuente antes de darlo por cierto.
+
+### Skills de otras personas
+
+Hay colecciones públicas de skills de SEO y marketing, como [marketingskills](https://github.com/coreyhaines31/marketingskills) (licencia MIT, en inglés). Sirven como referencia, pero no siguen las reglas R1–R6 de este arnés: no citan evidencia ni marcan lo pendiente.
+
+Antes de instalar una skill ajena:
+
+- **Ábrela y léela.** Una skill son instrucciones que tu IA va a obedecer.
+- **Si trae programas (scripts) o pide claves, no la instales sin ayuda técnica.**
+- **Fíjate en el nombre.** Muchas se llaman `seo-audit` o parecido; por eso las del curso llevan `lead-seo-` y las tuyas, tu propio prefijo.
 
 ## Por proveedor
 

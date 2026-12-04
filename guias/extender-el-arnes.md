@@ -6,7 +6,7 @@ Aquí el cambio es la regla **R4 «Marca lo que falta por verificar»**.
 ## El experimento (15 minutos)
 
 1. Abre [reglas/reglas-comunes.md](../reglas/reglas-comunes.md) y guarda una copia.
-2. **Corrida 1 · R4 desactivada.** Borra el bloque entre `R4-INICIO` y `R4-FIN`. Abre un chat nuevo, pega la instrucción del [README](../README.md#la-instrucción-cópiala-tal-cual) con los insumos de la [skill de contenido (flujo B)](../skills/contenido-eeat/SKILL.md), adjunta las reglas (sin R4), la skill y la evidencia. Guarda la respuesta.
+2. **Corrida 1 · R4 desactivada.** Borra el bloque entre `R4-INICIO` y `R4-FIN`. Abre un chat nuevo, pega la instrucción del [README](../README.md#la-instrucción-cópiala-tal-cual) con los insumos de la [skill de contenido (flujo B)](../skills/lead-seo-contenido-eeat/SKILL.md), adjunta las reglas (sin R4), la skill y la evidencia. Guarda la respuesta.
 3. **Corrida 2 · R4 activa.** Vuelve a poner el bloque. Abre **otro chat nuevo** (para que no recuerde la corrida 1), mismo texto, mismos adjuntos. Guarda la respuesta.
 4. Llena la tabla de abajo.
 

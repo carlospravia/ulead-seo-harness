@@ -1,5 +1,5 @@
 ---
-name: auditoria-on-page
+name: lead-seo-auditoria-on-page
 description: "Audita una página (URL) con evidencia citada [E#]: contenido, title, meta description, canonical, encabezados y JSON-LD. Úsala para una auditoría SEO on-page o revisar una ficha de producto."
 ---
 

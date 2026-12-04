@@ -1,5 +1,5 @@
 ---
-name: contenido-eeat
+name: lead-seo-contenido-eeat
 description: "Redacta una pieza corta con E-E-A-T, afirmación por afirmación, con evidencia citada [E#] y revisión crítica. Úsala para escribir contenido SEO, respuestas, secciones o guías defendibles."
 ---
 
