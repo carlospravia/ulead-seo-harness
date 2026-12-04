@@ -52,8 +52,8 @@ Roles: **Persona** conoce la tarea y decide → **IA** pregunta, redacta y revis
 
 ## Entrega
 
-1. El contenido completo de `skills/<nombre>/SKILL.md`, en un bloque listo para copiar.
-2. Dónde guardarlo: pregúntale dónde guarda sus archivos. Si usa GitHub: «Add file» → «Create new file» con el nombre `skills/<nombre>/SKILL.md`. Si no, un archivo de texto llamado `SKILL.md` en la carpeta que elija (por ejemplo, Drive), que adjuntará junto con las reglas.
+1. El contenido completo de `skills/<nombre>/SKILL.md`, en un bloque listo para copiar. Vuelve a mostrarlo entero en este mensaje, aunque no haya cambiado desde la revisión.
+2. Dónde guardarlo: pregúntale dónde guarda sus archivos. Si usa GitHub: «Add file» → «Create new file» con el nombre `skills/<nombre>/SKILL.md`. Si no, un archivo de texto llamado `SKILL.md` en la carpeta que elija (por ejemplo, Drive), que adjuntará junto con las reglas. Las reglas comunes se usan tal como están: no las adaptes ni las reescribas para su caso.
 3. La sección «Decisiones pendientes para la persona».
 
 ## Cómo revisar el resultado
@@ -64,7 +64,7 @@ Roles: **Persona** conoce la tarea y decide → **IA** pregunta, redacta y revis
 - [ ] ¿Cada paso dice quién lo hace y qué produce? ¿Queda algún «analiza bien»?
 - [ ] ¿Pide leer las reglas comunes sin copiarlas?
 - [ ] ¿La decisión final es de una persona?
-- [ ] Para ti, no para mostrar: arma una tabla con cada paso (incluida su línea «Produce:»), cada comprobación, cada ejemplo de insumo y cada frase de la Entrega. Al lado de cada uno, cita la respuesta de la persona de la que sale, o escribe **añadido** (también si sale de las reglas) o **deducido** (lo sacas de una respuesta que no lo dice). De ahí sale la lista corta del paso 4.
+- [ ] Para ti, no para mostrar: arma una tabla con cada paso (incluida su línea «Produce:»), cada comprobación, cada ejemplo de insumo y cada frase de la Entrega. Al lado de cada uno, cita la respuesta de la persona de la que sale, o escribe **añadido** (también si sale de las reglas) o **deducido** (lo sacas de una respuesta que no lo dice). De ahí sale la lista corta del paso 4: no dejes fuera ningún añadido, por pequeño que sea (una regla de formato, un nombre de archivo).
 - [ ] ¿La persona dijo sí o no a cada añadido y a cada deducido?
 - [ ] ¿Están todos los pasos que la persona nombró, incluidos los que hace ella?
 - [ ] ¿La probaste con un caso real?
