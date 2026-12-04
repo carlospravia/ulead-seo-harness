@@ -22,6 +22,31 @@ flowchart LR
 5. **Crea tu primera skill.** El método completo, con plantilla en blanco y una skill que te entrevista, está en [crea tu propia skill](crea-tu-propia-skill.md). La versión corta: con **«Add file»** → **«Create new file»**, crea `skills/descripcion-de-producto/SKILL.md` y copia dentro una skill existente, por ejemplo [la de contenido](../skills/contenido-eeat/SKILL.md). Cambia la cabecera: `name` igual al nombre de la carpeta (minúsculas y guiones) y `description` con qué hace y cuándo usarla. Mantén las cinco partes: cuándo usarlo, insumos, pasos, entrega y cómo revisar. Los enlaces a `plantilla.md` y `ejemplo-resuelto.md` apuntarán a archivos que aún no existen en tu carpeta: créalos o quita esos enlaces. Con eso ya funciona en cualquier chat. Solo si usas un agente y quieres que la encuentre sin adjuntarla, añade su puntero (opcional) ([integraciones](../integraciones/README.md#skills-dónde-las-encuentra-cada-herramienta)).
 6. **Úsalo en tu chat.** Igual que en el [README](../README.md): pega la instrucción y adjunta tus reglas, tu skill y tu evidencia. Si quieres que tu IA lea el repositorio directamente, mira [integraciones](../integraciones/README.md).
 
+## Que tu IA lo haga por ti
+
+No necesitas aprender los botones de GitHub. Necesitas saber **pedir** y saber **revisar**: tu IA prepara el cambio y tú lo aceptas.
+
+```mermaid
+flowchart LR
+    A["Tú pides"] --> B["La IA prepara el cambio en una rama"]
+    B --> C["Tú revisas"]
+    C --> D["Tú aceptas"]
+    D --> E["Queda en tu repositorio"]
+```
+
+1. **El paso 2 de arriba lo haces tú.** Crear tu copia con «Use this template» es un clic: ninguna de las cuatro IA documenta que lo haga por ti.
+2. **Conecta el agente de tu IA a tu copia.** Se abre la página oficial de GitHub: inicia sesión ahí y dale acceso solo a ese repositorio. Qué parte de cada IA puede escribir y qué plan pide: [integraciones](../integraciones/README.md#qué-ia-puede-escribir-en-tu-github).
+3. **Pídele los cambios con tus palabras.** Por ejemplo:
+   - «Agrega esta evidencia a `evidencia/` y anótala en `fuentes.md`.»
+   - «Añade a las reglas comunes que no usamos la palabra "barato".»
+   - «Sigue `skills/crear-skill/SKILL.md`: quiero una skill para…»
+   - Termina siempre con: «Muéstrame el cambio antes de guardarlo.»
+4. **Revisa y acepta.** Lee qué cambió. Si no es lo que pediste, dilo y que lo corrija. Solo tú aceptas el cambio: es la regla R6 aplicada a GitHub.
+
+**Nunca pegues tu contraseña ni una clave de GitHub en el chat.** El permiso se da en la página de GitHub. Si una IA te pide la contraseña, detente.
+
+El chat normal solo lee tu repositorio. Para escribir en él hace falta el agente de tu IA, casi siempre con un plan de pago. Sin plan de pago, los pasos 3 a 5 de arriba hacen lo mismo a mano.
+
 ## Cómo hacerlo crecer sin perderte
 
 | Hábito | Por qué |
