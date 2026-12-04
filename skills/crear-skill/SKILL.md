@@ -27,7 +27,7 @@ Cuando una persona repite una tarea y quiere que la IA la haga siempre igual: mi
 
 Roles: **Persona** conoce la tarea y decide → **IA** pregunta, redacta y revisa.
 
-1. **Entrevista (IA).** Haz estas preguntas **de una en una** y espera cada respuesta. No respondas tú por la persona; si no sabe, anota `[PENDIENTE: …]`. Si das ejemplos, usa palabras de la vida diaria y no metas en la skill ninguno que la persona no haya elegido.
+1. **Entrevista (IA).** Haz estas preguntas **de una en una** y espera cada respuesta. No respondas tú por la persona; si no sabe o duda («creo», «más o menos»), anota `[PENDIENTE: …]` y llévalo así al borrador. Si una pregunta tiene dos partes y solo responde una, anota la otra por separado. Si das ejemplos, usa palabras de la vida diaria y no metas en la skill ninguno que la persona no haya elegido.
    1. ¿Qué tarea quieres repetir? Dila en una frase: qué entra y qué sale. Si la respuesta trae más de una tarea, haz ya el paso 2 (Alcance) antes de seguir con la segunda pregunta.
    2. ¿Cuándo la usarías? ¿Con qué palabras la pedirías?
    3. ¿Qué necesitas tener a mano antes de empezar (insumos)?
@@ -60,7 +60,8 @@ Roles: **Persona** conoce la tarea y decide → **IA** pregunta, redacta y revis
 - [ ] ¿Cada paso dice quién lo hace y qué produce? ¿Queda algún «analiza bien»?
 - [ ] ¿Pide leer las reglas comunes sin copiarlas?
 - [ ] ¿La decisión final es de una persona?
-- [ ] Enumera cada frase del borrador que no salga de una respuesta de la persona ni de las partes fijas de la plantilla. ¿La persona las aceptó?
+- [ ] Para cada paso y cada comprobación del borrador, cita la respuesta de la persona de la que sale o márcalo como **añadido**. ¿La persona aceptó cada añadido?
+- [ ] ¿Están todos los pasos que la persona nombró, incluidos los que hace ella?
 - [ ] ¿La probaste con un caso real?
 
 Plantilla: [plantilla.md](plantilla.md) · Ejemplo: [ejemplo-resuelto.md](ejemplo-resuelto.md)
