@@ -23,7 +23,7 @@ description: "[Qué hace, en una frase]. Úsala para [cuándo usarla, con las pa
 |---|---|
 | [Insumo 1] | [Ejemplo] |
 | [Insumo 2] | [Ejemplo] |
-| Fuentes | Lista «Evidencia» numerada (`E1`, `E2`…) |
+| Fuentes | Lo que la IA debe citar (por ejemplo, el artículo o la ficha). La IA numera cada parte como `E1`, `E2`… |
 
 Si falta un insumo, pídelo antes de empezar.
 
@@ -38,6 +38,7 @@ Si falta un insumo, pídelo antes de empezar.
 
 [Qué archivo, tabla o secciones salen al final.]
 [Dónde se guarda: por ejemplo, `informes/[tarea]-<tema>-<fecha>.md`. Si la persona lo pega directo en otro lugar, dilo aquí.]
+Al final, la sección «Decisiones pendientes para la persona».
 
 ## Cómo revisar el resultado
 

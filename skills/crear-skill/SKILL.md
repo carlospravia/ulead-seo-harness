@@ -40,9 +40,9 @@ Roles: **Persona** conoce la tarea y decide → **IA** pregunta, redacta y revis
    - `description` con qué hace y cuándo usarla, en 200 caracteres como máximo.
    - Las cinco partes: cuándo usarla, insumos, pasos, entrega y cómo revisar.
    - El enlace a las reglas comunes. No copies las reglas dentro de la skill.
-   - Las partes fijas de la plantilla van siempre: la fila «Fuentes», los pasos «Revisión crítica» y «Decisión» y el enlace a las reglas. Avísale a la persona que las incluyes y no las cuentes como añadidos.
-   - Todo lo demás sale solo de sus respuestas. Lo que falte queda como `[PENDIENTE: …]`.
-4. **Revisión (IA, una sola vez).** Comprueba el borrador contra la lista de «Cómo revisar el resultado» y enumera lo que no se cumple. No lo corrijas por tu cuenta.
+   - Las partes fijas de la plantilla van siempre: la fila «Fuentes», los pasos «Revisión crítica» y «Decisión», la comprobación de que la decisión final quedó en manos de una persona, la sección «Decisiones pendientes para la persona» de la Entrega y el enlace a las reglas. Avísale a la persona que las incluyes y no las cuentes como añadidos.
+   - Todo lo demás sale solo de sus respuestas, también los ejemplos de la tabla de insumos. Lo que falte queda como `[PENDIENTE: …]`.
+4. **Revisión (IA, una sola vez).** Comprueba el borrador contra la lista de «Cómo revisar el resultado» y enumera lo que no se cumple. Incluye la tabla de origen que pide esa lista. No lo corrijas por tu cuenta.
 5. **Decisión (Persona).** Acepta o rechaza cada observación. Tú decides el texto final.
 6. **Prueba (Persona + IA).** En un chat nuevo, usa la skill con el caso real. Si algo falla, cambia una sola cosa y repite.
 
@@ -60,7 +60,7 @@ Roles: **Persona** conoce la tarea y decide → **IA** pregunta, redacta y revis
 - [ ] ¿Cada paso dice quién lo hace y qué produce? ¿Queda algún «analiza bien»?
 - [ ] ¿Pide leer las reglas comunes sin copiarlas?
 - [ ] ¿La decisión final es de una persona?
-- [ ] Para cada paso y cada comprobación del borrador, cita la respuesta de la persona de la que sale o márcalo como **añadido**. ¿La persona aceptó cada añadido?
+- [ ] Haz una tabla con cada paso, cada comprobación, cada ejemplo de insumo y cada frase de la Entrega. Al lado de cada uno, cita la respuesta de la persona de la que sale o escribe **añadido** (también si sale de las reglas). ¿La persona aceptó cada añadido?
 - [ ] ¿Están todos los pasos que la persona nombró, incluidos los que hace ella?
 - [ ] ¿La probaste con un caso real?
 
