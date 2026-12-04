@@ -4,14 +4,13 @@
 
 - Hallazgos: [informe de auditoría del que salen]
 - Lo que sé del equipo:
-- Fecha de hoy (línea base):
-- Fuentes: ver «Evidencia»
+- Fecha de hoy:
 
 ## Tabla de acciones
 
-| Prioridad | Acción | Impacto | Esfuerzo | Métrica | Cómo y cuándo medir | Responsable |
-|---|---|---|---|---|---|---|
-| 1, 2, 3… |  | Alto / Medio / Bajo + por qué [E#] | Alto / Medio / Bajo |  | Comprobación y fecha de revisión |  |
+| Prioridad | Acción | Impacto | Esfuerzo | Cómo comprobarlo y cuándo | Responsable |
+|---|---|---|---|---|---|
+| 1 |  | Alto / Medio / Bajo + por qué [E#] |  |  |  |
 
 Criterio de prioridad:
 
@@ -21,9 +20,7 @@ Criterio de prioridad:
 
 ## Mis decisiones
 
-| Acción | Orden final | Responsable | Fecha de revisión | Por qué |
-|---|---|---|---|---|
-|  |  |  |  |  |
+-
 
 ## Evidencia
 
