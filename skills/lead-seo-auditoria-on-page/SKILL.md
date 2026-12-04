@@ -1,5 +1,5 @@
 ---
-name: auditoria-on-page
+name: lead-seo-auditoria-on-page
 description: "Audita una página (URL) con evidencia citada [E#]: contenido, title, meta description, canonical, encabezados y JSON-LD. Úsala para una auditoría SEO on-page o revisar una ficha de producto."
 ---
 
@@ -22,6 +22,9 @@ Cuando quieres revisar una página concreta (una URL) y obtener una lista corta 
    - Captura de pantalla.
    - Opcional: filas exportadas de Screaming Frog (CSV) — solo reales, nunca inventadas. Ejemplo: [screaming-frog-internal-html.csv](../../evidencia/pataclub-alimento-senior/screaming-frog-internal-html.csv) ([E9]).
 3. Una lista «Evidencia» numerada (`E1`, `E2`…) que diga qué es cada archivo o fragmento.
+
+Sirve para cualquier página: la de PataClub es solo el ejemplo de la clase.
+Si falta un insumo, pídelo antes de empezar y di cuáles necesitas. Si solo recibes la URL y no puedes abrirla, pide el texto visible o el HTML guardado: no audites de memoria.
 
 ## Pasos (lo que hace la IA)
 

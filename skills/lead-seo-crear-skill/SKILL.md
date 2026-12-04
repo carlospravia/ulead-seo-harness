@@ -1,5 +1,5 @@
 ---
-name: crear-skill
+name: lead-seo-crear-skill
 description: "Entrevista a la persona y redacta un SKILL.md nuevo con cinco partes: cuándo usarla, insumos, pasos, entrega y revisión. Úsala para crear una skill o convertir una tarea repetida en flujo."
 ---
 

@@ -26,6 +26,7 @@ Pregúntate: ¿puedo decir en una frase qué entra y qué sale?
 Es la cabecera del archivo. La IA decide si usa tu skill leyendo solo estas dos líneas, así que importan mucho.
 
 - `name`: en minúsculas y con guiones, igual al nombre de la carpeta. Ejemplo: `meta-description`.
+- **Ponle un prefijo tuyo:** el de tu marca o tu equipo, por ejemplo `pataclub-meta-description`. Las skills del curso usan `lead-seo-`; no lo uses en las tuyas. Así sabes de quién es cada skill cuando tengas muchas, y no chocan con las que instales de otras personas.
 - `description`: qué hace y cuándo usarla, en una o dos frases y con las palabras que tú usarías al pedirla. Máximo 200 caracteres para que sirva también en la app de Claude.
 
 ### 3 · Lista insumos, pasos y entrega
@@ -52,8 +53,8 @@ Si tu skill trabaja con imágenes, adjúntalas en la prueba. Sin ellas la IA te 
 
 | Forma | Cómo |
 |---|---|
-| **Con ayuda de tu IA** (recomendada) | Adjunta a tu chat tres archivos: [reglas/reglas-comunes.md](../reglas/reglas-comunes.md), [skills/crear-skill/SKILL.md](../skills/crear-skill/SKILL.md) y [skills/crear-skill/plantilla.md](../skills/crear-skill/plantilla.md). Escribe: «Sigue paso a paso el flujo adjunto: quiero crear una skill para [tu tarea]». La IA te hace las preguntas del método y te entrega el archivo listo. |
-| **A mano** | Copia la [plantilla en blanco](../skills/crear-skill/plantilla.md) y rellena cada parte. Mira el [ejemplo resuelto](../skills/crear-skill/ejemplo-resuelto.md). |
+| **Con ayuda de tu IA** (recomendada) | Adjunta a tu chat tres archivos: [reglas/reglas-comunes.md](../reglas/reglas-comunes.md), [skills/lead-seo-crear-skill/SKILL.md](../skills/lead-seo-crear-skill/SKILL.md) y [skills/lead-seo-crear-skill/plantilla.md](../skills/lead-seo-crear-skill/plantilla.md). Escribe: «Sigue paso a paso el flujo adjunto: quiero crear una skill para [tu tarea]». La IA te hace las preguntas del método y te entrega el archivo listo. |
+| **A mano** | Copia la [plantilla en blanco](../skills/lead-seo-crear-skill/plantilla.md) y rellena cada parte. Mira el [ejemplo resuelto](../skills/lead-seo-crear-skill/ejemplo-resuelto.md). |
 
 ## Dónde se guarda
 

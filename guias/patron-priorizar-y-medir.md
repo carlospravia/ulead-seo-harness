@@ -3,6 +3,8 @@
 Cuando ya tienes hallazgos (por ejemplo, de la skill de auditoría, flujo A), este patrón te ayuda a decidir qué hacer primero y cómo saber si funcionó.
 Usa las mismas [reglas comunes](../reglas/reglas-comunes.md): cada acción remite a evidencia, lo que falta se marca y **la persona decide**.
 
+> Este patrón ya es una skill: [lead-seo-priorizar-y-medir](../skills/lead-seo-priorizar-y-medir/SKILL.md) (flujo C), con su plantilla y un ejemplo resuelto. Esta guía explica la tabla.
+
 ## Insumos
 
 - La tabla de hallazgos (con su evidencia `[E#]`).

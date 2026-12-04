@@ -1,5 +1,5 @@
 ---
-name: contenido-eeat
+name: lead-seo-contenido-eeat
 description: "Redacta una pieza corta con E-E-A-T, afirmación por afirmación, con evidencia citada [E#] y revisión crítica. Úsala para escribir contenido SEO, respuestas, secciones o guías defendibles."
 ---
 
@@ -24,6 +24,9 @@ Cuando necesitas una pieza corta (respuesta, sección de página, guía) que una
 | Objetivo | Ayudar a decidir antes de comprar |
 | Hechos | Lo que sabes y puedes mostrar |
 | Fuentes | Lista «Evidencia» numerada (`E1`, `E2`…) |
+
+Sirve para cualquier tema: los ejemplos de la tabla son los de la clase.
+Si falta un insumo, pídelo antes de empezar y di cuáles necesitas. Sin hechos ni fuentes no hay pieza.
 
 ## Pasos
 
