@@ -59,6 +59,8 @@ Si tu skill trabaja con imágenes, adjúntalas en la prueba. Sin ellas la IA te 
 
 En tu repositorio, desde el navegador: **«Add file»** → **«Create new file»**, y como nombre escribe `skills/<nombre>/SKILL.md` (GitHub crea las carpetas al escribir las barras). Pega el contenido y guarda con **«Commit changes…»**.
 
+¿Todavía no tienes repositorio? Guarda el texto en un archivo llamado `SKILL.md` en la carpeta que uses (por ejemplo, Drive) y adjúntalo junto con las reglas. Funciona igual.
+
 Con eso ya funciona en cualquier chat: la adjuntas junto con las reglas y la evidencia. Si usas un agente y quieres que la encuentre sin adjuntarla, añade su puntero ([integraciones](../integraciones/README.md#skills-dónde-las-encuentra-cada-herramienta)).
 
 ## Antes de darla por buena
