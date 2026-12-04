@@ -25,6 +25,9 @@ Cuando necesitas una pieza corta (respuesta, sección de página, guía) que una
 | Hechos | Lo que sabes y puedes mostrar |
 | Fuentes | Lista «Evidencia» numerada (`E1`, `E2`…) |
 
+Sirve para cualquier tema: los ejemplos de la tabla son los de la clase.
+Si falta un insumo, pídelo antes de empezar y di cuáles necesitas. Sin hechos ni fuentes no hay pieza.
+
 ## Pasos
 
 Hay cuatro roles, en este orden: **Estudiante** define la pregunta y aporta evidencia → **IA** prepara el borrador → **Revisor** busca afirmaciones sin respaldo → **Estudiante** toma la decisión editorial.

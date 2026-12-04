@@ -23,6 +23,9 @@ Cuando quieres revisar una página concreta (una URL) y obtener una lista corta 
    - Opcional: filas exportadas de Screaming Frog (CSV) — solo reales, nunca inventadas. Ejemplo: [screaming-frog-internal-html.csv](../../evidencia/pataclub-alimento-senior/screaming-frog-internal-html.csv) ([E9]).
 3. Una lista «Evidencia» numerada (`E1`, `E2`…) que diga qué es cada archivo o fragmento.
 
+Sirve para cualquier página: la de PataClub es solo el ejemplo de la clase.
+Si falta un insumo, pídelo antes de empezar y di cuáles necesitas. Si solo recibes la URL y no puedes abrirla, pide el texto visible o el HTML guardado: no audites de memoria.
+
 ## Pasos (lo que hace la IA)
 
 1. **Declara el modo.** Di qué evidencia recibiste: «solo texto visible», «con HTML», «con Screaming Frog».
