@@ -1,7 +1,7 @@
 # Plantilla · SKILL.md en blanco
 
-Copia todo el bloque en un archivo nuevo llamado `skills/<nombre>/SKILL.md` y cambia lo que está entre corchetes.
-Las tres rayas del principio forman parte del archivo: no las borres.
+Copia lo que está dentro del bloque en un archivo nuevo llamado `skills/<nombre>/SKILL.md` y cambia lo que está entre corchetes.
+Empieza a copiar en las tres rayas (`---`), que forman parte del archivo: no las borres. Las líneas con tres comillas invertidas que rodean el bloque no se copian.
 
 ```markdown
 ---

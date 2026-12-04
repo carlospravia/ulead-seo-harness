@@ -46,11 +46,13 @@ Sin esta parte no tienes una skill: tienes un pedido largo.
 
 Usa la skill con un caso del que ya conoces la respuesta. Compara. Cambia **una sola cosa** y repite, igual que en [extender el arnés](extender-el-arnes.md). Guarda el mejor resultado como `ejemplo-resuelto.md`: le sirve a la IA y te sirve a ti.
 
+Si tu skill trabaja con imágenes, adjúntalas en la prueba. Sin ellas la IA te pedirá que las describas y puede terminar copiando textos que ya están en la página.
+
 ## Dos formas de hacerlo
 
 | Forma | Cómo |
 |---|---|
-| **Con ayuda de tu IA** (recomendada) | Adjunta a tu chat [reglas/reglas-comunes.md](../reglas/reglas-comunes.md) y [skills/crear-skill/SKILL.md](../skills/crear-skill/SKILL.md), y escribe: «Sigue paso a paso el flujo adjunto: quiero crear una skill para [tu tarea]». La IA te hace las preguntas del método y te entrega el archivo listo. |
+| **Con ayuda de tu IA** (recomendada) | Adjunta a tu chat tres archivos: [reglas/reglas-comunes.md](../reglas/reglas-comunes.md), [skills/crear-skill/SKILL.md](../skills/crear-skill/SKILL.md) y [skills/crear-skill/plantilla.md](../skills/crear-skill/plantilla.md). Escribe: «Sigue paso a paso el flujo adjunto: quiero crear una skill para [tu tarea]». La IA te hace las preguntas del método y te entrega el archivo listo. |
 | **A mano** | Copia la [plantilla en blanco](../skills/crear-skill/plantilla.md) y rellena cada parte. Mira el [ejemplo resuelto](../skills/crear-skill/ejemplo-resuelto.md). |
 
 ## Dónde se guarda
