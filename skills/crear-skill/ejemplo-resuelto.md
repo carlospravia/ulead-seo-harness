@@ -1,7 +1,7 @@
 # Ejemplo resuelto · De una tarea repetida a una skill
 
 Este ejemplo lo armó el curso a mano para mostrar el resultado esperado del método. No es la salida literal de una IA.
-La skill sí se probó de punta a punta el 4 de diciembre de 2026, con Claude y una persona simulada (dos corridas independientes, con tareas distintas): la entrevista, el borrador, la revisión y la prueba funcionaron, y de ahí salieron ajustes a los pasos.
+La skill sí se probó de punta a punta el 4 de diciembre de 2026, con Claude y una persona simulada (cinco corridas independientes, con tareas distintas; en las dos últimas, la persona y la IA fueron modelos separados): la entrevista, el borrador, la revisión y la prueba funcionaron, y de ahí salieron ajustes a los pasos.
 
 ## La entrevista (resumen)
 
