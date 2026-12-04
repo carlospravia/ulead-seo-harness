@@ -37,7 +37,7 @@ Si falta un insumo, pídelo antes de empezar.
 ## Entrega
 
 [Qué archivo, tabla o secciones salen al final.]
-Guárdalo en `informes/` con un nombre como `[tarea]-<tema>-<fecha>.md`.
+[Dónde se guarda: por ejemplo, `informes/[tarea]-<tema>-<fecha>.md`. Si la persona lo pega directo en otro lugar, dilo aquí.]
 
 ## Cómo revisar el resultado
 
